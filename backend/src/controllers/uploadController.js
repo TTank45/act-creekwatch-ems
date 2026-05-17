@@ -59,6 +59,9 @@ const uploadCsvFile = (req, res) => {
   }
 
   if (!isCsvFile(req.file)) {
+    console.warn(
+  `Suspicious upload blocked: ${req.file.originalname}`
+);
     return res.status(400).json({
       message: "Only CSV files are allowed.",
     });

@@ -1,5 +1,13 @@
-import { Routes, Route } from "react-router-dom";
+import {
+  Routes,
+  Route,
+  useNavigate,
+} from "react-router-dom";
 
+import {
+  useEffect,
+  useRef,
+} from "react";
 import HomePage from "../pages/HomePage";
 import PublicDashboardPage from "../pages/PublicDashboardPage";
 import VolunteerDashboardPage from "../pages/VolunteerDashboardPage";
@@ -15,6 +23,48 @@ import Footer from "../components/layout/Footer";
 import ProtectedRoute from "../components/common/ProtectedRoute";
 
 function AppRouter() {
+  const navigate = useNavigate();
+
+const logoutTimer = useRef(null);
+useEffect(() => {
+  const resetTimer = () => {
+    clearTimeout(logoutTimer.current);
+
+    logoutTimer.current = setTimeout(() => {
+      localStorage.removeItem("user");
+
+      alert(
+        "Session expired due to inactivity."
+      );
+
+      navigate("/login");
+    }, 1 * 60 * 1000); // 1 minutes
+  };
+
+  const events = [
+    "mousemove",
+    "keydown",
+    "click",
+    "scroll",
+  ];
+
+  events.forEach((event) => {
+    window.addEventListener(event, resetTimer);
+  });
+
+  resetTimer();
+
+  return () => {
+    clearTimeout(logoutTimer.current);
+
+    events.forEach((event) => {
+      window.removeEventListener(
+        event,
+        resetTimer
+      );
+    });
+  };
+}, [navigate]);
   return (
     <>
       <Navbar />

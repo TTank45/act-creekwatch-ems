@@ -1,3 +1,4 @@
+import { useMemo, useState } from "react";
 import {
   LineChart,
   Line,
@@ -51,28 +52,64 @@ function getParameterStatus(parameter, value) {
   return { label: "Unknown", color: "#6c757d" };
 }
 
-function TrendChart({ data, selectedSite }) {
+function getEntryTimestamp(entry) {
+  return entry.timestamp || entry.date || "";
+}
+
+function getEntryDate(entry) {
+  return String(getEntryTimestamp(entry)).split(" ")[0];
+}
+
+function getEntryTime(entry) {
+  const parts = String(getEntryTimestamp(entry)).split(" ");
+  return parts.slice(1).join(" ") || getEntryTimestamp(entry);
+}
+
+function TrendChart({ data = [] }) {
+  const [selectedSite, setSelectedSite] = useState("All Sites");
+  const [selectedDate, setSelectedDate] = useState("");
+  const [selectedParameter, setSelectedParameter] = useState("all");
+
+  const availableSites = useMemo(() => {
+    return [
+      "All Sites",
+      ...new Set(data.map((entry) => entry.siteName).filter(Boolean)),
+    ];
+  }, [data]);
+
+  const availableDates = useMemo(() => {
+    return [
+      ...new Set(data.map((entry) => getEntryDate(entry)).filter(Boolean)),
+    ].sort();
+  }, [data]);
+
+  const filteredData = useMemo(() => {
+    let filtered = data;
+
+    if (selectedSite !== "All Sites") {
+      filtered = filtered.filter((entry) => entry.siteName === selectedSite);
+    }
+
+    if (selectedDate) {
+      filtered = filtered.filter((entry) => getEntryDate(entry) === selectedDate);
+    }
+
+    return filtered;
+  }, [data, selectedSite, selectedDate]);
+
   const latestReading =
-    data && data.length > 0
-      ? data[data.length - 1]
-      : null;
+    filteredData.length > 0 ? filteredData[filteredData.length - 1] : null;
 
   const phStatus = latestReading
     ? getParameterStatus("ph", latestReading.ph)
     : null;
 
   const turbidityStatus = latestReading
-    ? getParameterStatus(
-        "turbidity",
-        latestReading.turbidity
-      )
+    ? getParameterStatus("turbidity", latestReading.turbidity)
     : null;
 
   const oxygenStatus = latestReading
-    ? getParameterStatus(
-        "oxygen",
-        latestReading.oxygen
-      )
+    ? getParameterStatus("oxygen", latestReading.oxygen)
     : null;
 
   return (
@@ -86,12 +123,7 @@ function TrendChart({ data, selectedSite }) {
           borderRadius: "8px",
         }}
       >
-        <strong>
-          Active Monitoring Site:
-        </strong>{" "}
-        {selectedSite === "All Sites"
-          ? "All Monitored Creek Sites"
-          : selectedSite}
+        <strong>Historical Telemetry Explorer</strong>
 
         <p
           style={{
@@ -99,10 +131,8 @@ function TrendChart({ data, selectedSite }) {
             color: "#555",
           }}
         >
-          Live IoT telemetry stream
-          showing pH, turbidity, and
-          dissolved oxygen trends over
-          time.
+          Filter stored telemetry history by creek, date, and water-quality
+          parameter.
         </p>
       </div>
 
@@ -111,8 +141,7 @@ function TrendChart({ data, selectedSite }) {
           style={{
             marginBottom: "1.5rem",
             display: "grid",
-            gridTemplateColumns:
-              "repeat(auto-fit, minmax(220px, 1fr))",
+            gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))",
             gap: "1rem",
           }}
         >
@@ -124,13 +153,10 @@ function TrendChart({ data, selectedSite }) {
               borderLeft: `5px solid ${phStatus.color}`,
             }}
           >
-            <h4 style={{ marginBottom: "0.5rem" }}>
-              Latest pH
-            </h4>
+            <h4 style={{ marginBottom: "0.5rem" }}>Latest pH</h4>
 
             <p style={{ margin: "0 0 0.4rem 0" }}>
-              <strong>Value:</strong>{" "}
-              {latestReading.ph}
+              <strong>Value:</strong> {latestReading.ph}
             </p>
 
             <p
@@ -152,13 +178,10 @@ function TrendChart({ data, selectedSite }) {
               borderLeft: `5px solid ${turbidityStatus.color}`,
             }}
           >
-            <h4 style={{ marginBottom: "0.5rem" }}>
-              Latest Turbidity
-            </h4>
+            <h4 style={{ marginBottom: "0.5rem" }}>Latest Turbidity</h4>
 
             <p style={{ margin: "0 0 0.4rem 0" }}>
-              <strong>Value:</strong>{" "}
-              {latestReading.turbidity} NTU
+              <strong>Value:</strong> {latestReading.turbidity} NTU
             </p>
 
             <p
@@ -185,8 +208,7 @@ function TrendChart({ data, selectedSite }) {
             </h4>
 
             <p style={{ margin: "0 0 0.4rem 0" }}>
-              <strong>Value:</strong>{" "}
-              {latestReading.oxygen} mg/L
+              <strong>Value:</strong> {latestReading.oxygen} mg/L
             </p>
 
             <p
@@ -201,74 +223,159 @@ function TrendChart({ data, selectedSite }) {
           </div>
         </div>
       )}
-      <ResponsiveContainer
-        width="100%"
-        height={350}
+
+      <div
+        style={{
+          display: "flex",
+          gap: "1rem",
+          flexWrap: "wrap",
+          marginBottom: "1rem",
+          alignItems: "center",
+        }}
       >
-        <LineChart
-          data={data}
-          margin={{
-            top: 10,
-            right: 30,
-            left: 10,
-            bottom: 10,
+        <div>
+          <label>
+            <strong>Creek:</strong>
+          </label>
+          <br />
+          <select
+            value={selectedSite}
+            onChange={(e) => setSelectedSite(e.target.value)}
+            style={{
+              marginTop: "0.3rem",
+              padding: "0.45rem",
+            }}
+          >
+            {availableSites.map((site) => (
+              <option key={site} value={site}>
+                {site}
+              </option>
+            ))}
+          </select>
+        </div>
+
+        <div>
+          <label>
+            <strong>Date:</strong>
+          </label>
+          <br />
+          <select
+            value={selectedDate}
+            onChange={(e) => setSelectedDate(e.target.value)}
+            style={{
+              marginTop: "0.3rem",
+              padding: "0.45rem",
+            }}
+          >
+            <option value="">All Dates</option>
+
+            {availableDates.map((date) => (
+              <option key={date} value={date}>
+                {date}
+              </option>
+            ))}
+          </select>
+        </div>
+
+        <div>
+          <label>
+            <strong>Parameter:</strong>
+          </label>
+          <br />
+          <select
+            value={selectedParameter}
+            onChange={(e) => setSelectedParameter(e.target.value)}
+            style={{
+              marginTop: "0.3rem",
+              padding: "0.45rem",
+            }}
+          >
+            <option value="all">All Parameters</option>
+            <option value="ph">pH</option>
+            <option value="turbidity">Turbidity</option>
+            <option value="oxygen">Dissolved Oxygen</option>
+          </select>
+        </div>
+      </div>
+
+      {filteredData.length > 0 ? (
+       <div
+  style={{
+    width: "100%",
+    overflowX: "auto",
+    paddingBottom: "10px",
+  }}
+>
+  <div
+    style={{
+minWidth: `${Math.max(filteredData.length * 45, 1400)}px`,      height: "350px",
+    }}
+  >
+    <ResponsiveContainer width="100%" height="100%">
+      <LineChart
+        data={filteredData}
+        margin={{
+          top: 10,
+          right: 30,
+          left: 10,
+          bottom: 10,
+        }}
+      >
+        <CartesianGrid strokeDasharray="3 3" />
+
+        <XAxis
+          dataKey="timestamp"
+          tickFormatter={(value) => {
+            const date = new Date(value);
+
+            return date.toLocaleTimeString("en-AU", {
+              hour: "numeric",
+              minute: "2-digit",
+            });
           }}
-        >
-          <CartesianGrid strokeDasharray="3 3" />
+interval="preserveStartEnd"
+minTickGap={50}          
+angle={-20}
+          textAnchor="end"
+          height={60}
+        />
 
-          <XAxis
-            dataKey="date"
-            tickFormatter={(value) => {
-              const parts = value.split(" ");
-              return parts[1] || value;
-            }}
-            interval="preserveStartEnd"
-            minTickGap={40}
-          />
+        <YAxis
+          label={{
+            value: "Sensor Values",
+            angle: -90,
+            position: "insideLeft",
+          }}
+        />
 
-          <YAxis
-            label={{
-              value: "Sensor Values",
-              angle: -90,
-              position: "insideLeft",
-            }}
-          />
+        <Tooltip
+  labelFormatter={(label) => {
+    return new Date(label).toLocaleString("en-AU", {
+      dateStyle: "medium",
+      timeStyle: "short",
+    });
+  }}
+  formatter={(value, name) => {
+    if (name === "pH Level") {
+      return [value, "pH Level"];
+    }
 
-          <Tooltip
-            formatter={(value, name) => {
-              if (name === "pH Level") {
-                return [value, "pH Level"];
-              }
+    if (name === "Turbidity (NTU)") {
+      return [`${value} NTU`, "Turbidity"];
+    }
 
-              if (
-                name ===
-                "Turbidity (NTU)"
-              ) {
-                return [
-                  `${value} NTU`,
-                  "Turbidity",
-                ];
-              }
+    if (name === "Dissolved Oxygen (mg/L)") {
+      return [`${value} mg/L`, "Dissolved Oxygen"];
+    }
 
-              if (
-                name ===
-                "Dissolved Oxygen (mg/L)"
-              ) {
-                return [
-                  `${value} mg/L`,
-                  "Dissolved Oxygen",
-                ];
-              }
+    return [value, name];
+  }}
+/>
 
-              return [value, name];
-            }}
-          />
+        <Legend verticalAlign="top" height={40} />
 
-          <Legend
-            verticalAlign="top"
-            height={40}
-          />
-
+        {(selectedParameter === "all" ||
+          selectedParameter === "oxygen") && (
           <Line
             type="monotone"
             dataKey="oxygen"
@@ -277,9 +384,11 @@ function TrendChart({ data, selectedSite }) {
             strokeWidth={3}
             dot={false}
             activeDot={{ r: 6 }}
-            animationDuration={300}
           />
+        )}
 
+        {(selectedParameter === "all" ||
+          selectedParameter === "ph") && (
           <Line
             type="monotone"
             dataKey="ph"
@@ -288,9 +397,11 @@ function TrendChart({ data, selectedSite }) {
             strokeWidth={3}
             dot={false}
             activeDot={{ r: 6 }}
-            animationDuration={300}
           />
+        )}
 
+        {(selectedParameter === "all" ||
+          selectedParameter === "turbidity") && (
           <Line
             type="monotone"
             dataKey="turbidity"
@@ -299,10 +410,15 @@ function TrendChart({ data, selectedSite }) {
             strokeWidth={3}
             dot={false}
             activeDot={{ r: 6 }}
-            animationDuration={300}
           />
-        </LineChart>
-      </ResponsiveContainer>
+        )}
+      </LineChart>
+    </ResponsiveContainer>
+  </div>
+</div>
+      ) : (
+        <p>No telemetry history available for the selected filters.</p>
+      )}
 
       <div
         style={{
@@ -312,9 +428,7 @@ function TrendChart({ data, selectedSite }) {
           borderRadius: "8px",
         }}
       >
-        <h4 style={{ marginBottom: "0.5rem" }}>
-          Parameter Guide
-        </h4>
+        <h4 style={{ marginBottom: "0.5rem" }}>Parameter Guide</h4>
 
         <ul
           style={{
@@ -324,27 +438,18 @@ function TrendChart({ data, selectedSite }) {
           }}
         >
           <li>
-            <strong>pH:</strong> Acidity
-            level (no unit). Normal range:
-            6.5–8.5
+            <strong>pH:</strong> Acidity level. Normal range: 6.5–8.5.
           </li>
 
           <li>
-            <strong>Turbidity:</strong>{" "}
-            Water clarity (NTU). Clean
-            water: 0–5 NTU
+            <strong>Turbidity:</strong> Water clarity. Clean water: 0–5 NTU.
           </li>
 
           <li>
-            <strong>
-              Dissolved Oxygen:
-            </strong>{" "}
-            Oxygen level (mg/L). Healthy:
-            6–10 mg/L
+            <strong>Dissolved Oxygen:</strong> Healthy range: 6–10 mg/L.
           </li>
         </ul>
       </div>
-      <div style={{ height: "120px" }}></div>
     </div>
   );
 }

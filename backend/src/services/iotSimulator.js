@@ -21,6 +21,11 @@ const telemetryHistoryFilePath = path.join(
 );
 
 let currentSimulationMode = "NORMAL";
+const modeArg = process.argv[2];
+
+if (modeArg) {
+  currentSimulationMode = modeArg.toUpperCase();
+}
 let simulatorEnabled = true;
 function readJson(filePath, fallback = []) {
   try {
@@ -73,8 +78,7 @@ function getSimulatorEnabled() {
 }
 
 function generateRandomReading(siteName, latitude, longitude) {
-  const now = new Date();
-
+const now = new Date();
   let pH;
   let turbidity;
   let dissolvedOxygen;
@@ -263,7 +267,7 @@ const telemetryEntries = readings.map((reading) => ({
 
 history.push(...telemetryEntries);
 
-const trimmedHistory = history.slice(-100);
+const trimmedHistory = history.slice(-500);
 
 writeJson(telemetryHistoryFilePath, trimmedHistory);
 
@@ -288,6 +292,7 @@ function startIotSimulator() {
 
 module.exports = {
     
+    
   startIotSimulator,
   setSimulationMode,
   getSimulationMode,
@@ -295,3 +300,6 @@ module.exports = {
   setSimulatorEnabled,
   getSimulatorEnabled,
 };
+if (require.main === module) {
+  startIotSimulator();
+}

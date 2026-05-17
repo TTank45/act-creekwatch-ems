@@ -1,0 +1,22 @@
+[
+  {
+    "username": "benji",
+    "password": "$2b$10$gi/ruNZnOGZGAKz2ib1QNOjm1pPJOQkvZbpsf7L79hsf0dNzru3OS",
+    "role": "volunteer"
+  },
+  {
+    "username": "tashi",
+    "password": "$2b$10$Gy9lIqMORrUww4axaLE6BOrDrcFGdxTg8avX4ZNeiMFCF0ApO.6LG",
+    "role": "volunteer"
+  },
+  {
+    "username": "kushal",
+    "password": "$2b$10$sv0wjtvrEezD8pnrGiktbeHNWINwFvEGnfPlkKhf84ZKgkoQr3TXe",
+    "role": "volunteer"
+  },
+  {
+    "username": "rahool",
+    "password": "$2b$10$l6Vle35J6dlDg2iqBAMZ8ObRU6sxi3zLsO3EoAs9T9UMt6XLT0ZuW",
+    "role": "coordinator"
+  }
+]

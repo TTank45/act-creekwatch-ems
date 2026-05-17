@@ -1,0 +1,13 @@
+Summary,Issue Type,Epic Name,Start Date,Due Date,Description
+Planning Stages,Epic,,2025-08-04,2025-08-10,Project planning phase
+Task 1 - Planning,Task,Planning Stages,2025-08-04,2025-08-05,Planning task
+Task 2 - Planning,Task,Planning Stages,2025-08-05,2025-08-06,Planning task
+Task 3 - Planning,Task,Planning Stages,2025-08-06,2025-08-07,Planning task
+Execution Stage,Epic,,2025-08-11,2025-09-01,Execution phase
+Task 1 - Execution,Task,Execution Stage,2025-08-11,2025-08-15,Execution task
+Task 2 - Execution,Task,Execution Stage,2025-08-16,2025-08-20,Execution task
+Task 3 - Execution,Task,Execution Stage,2025-08-21,2025-08-25,Execution task
+Review Stage,Epic,,2025-09-02,2025-09-11,Review phase
+Task 1 - Review,Task,Review Stage,2025-09-02,2025-09-05,Review task
+Task 2 - Review,Task,Review Stage,2025-09-06,2025-09-08,Review task
+Task 3 - Review,Task,Review Stage,2025-09-09,2025-09-11,Review task

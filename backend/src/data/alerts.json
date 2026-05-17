@@ -1,1 +1,134 @@
-[]
+[
+  {
+    "id": 1,
+    "title": "High Turbidity",
+    "severity": "High",
+    "parameter": "Turbidity",
+    "value": 19.1,
+    "unit": "NTU",
+    "location": "Yarralumla Creek",
+    "time": "2026-05-16 12:20:12 am",
+    "status": "Open"
+  },
+  {
+    "id": 100,
+    "title": "Low Dissolved Oxygen",
+    "severity": "Moderate",
+    "parameter": "Dissolved Oxygen",
+    "value": 3.1,
+    "unit": "mg/L",
+    "location": "Yarralumla Creek",
+    "time": "2026-05-16 12:20:12 am",
+    "status": "Open"
+  },
+  {
+    "id": 200,
+    "title": "High E. coli",
+    "severity": "High",
+    "parameter": "E. coli",
+    "value": 617,
+    "unit": "CFU/100mL",
+    "location": "Yarralumla Creek",
+    "time": "2026-05-16 12:20:12 am",
+    "status": "Open"
+  },
+  {
+    "id": 300,
+    "title": "Abnormal pH",
+    "severity": "Moderate",
+    "parameter": "pH",
+    "value": 5.8,
+    "unit": "",
+    "location": "Yarralumla Creek",
+    "time": "2026-05-16 12:20:12 am",
+    "status": "Open"
+  },
+  {
+    "id": 2,
+    "title": "High Turbidity",
+    "severity": "High",
+    "parameter": "Turbidity",
+    "value": 19,
+    "unit": "NTU",
+    "location": "Molonglo River",
+    "time": "2026-05-16 12:20:12 am",
+    "status": "Open"
+  },
+  {
+    "id": 101,
+    "title": "Low Dissolved Oxygen",
+    "severity": "Moderate",
+    "parameter": "Dissolved Oxygen",
+    "value": 2.6,
+    "unit": "mg/L",
+    "location": "Molonglo River",
+    "time": "2026-05-16 12:20:12 am",
+    "status": "Open"
+  },
+  {
+    "id": 201,
+    "title": "High E. coli",
+    "severity": "High",
+    "parameter": "E. coli",
+    "value": 625,
+    "unit": "CFU/100mL",
+    "location": "Molonglo River",
+    "time": "2026-05-16 12:20:12 am",
+    "status": "Open"
+  },
+  {
+    "id": 301,
+    "title": "Abnormal pH",
+    "severity": "Moderate",
+    "parameter": "pH",
+    "value": 5.3,
+    "unit": "",
+    "location": "Molonglo River",
+    "time": "2026-05-16 12:20:12 am",
+    "status": "Open"
+  },
+  {
+    "id": 3,
+    "title": "High Turbidity",
+    "severity": "High",
+    "parameter": "Turbidity",
+    "value": 15.9,
+    "unit": "NTU",
+    "location": "Gungahlin Pond",
+    "time": "2026-05-16 12:20:12 am",
+    "status": "Open"
+  },
+  {
+    "id": 102,
+    "title": "Low Dissolved Oxygen",
+    "severity": "Moderate",
+    "parameter": "Dissolved Oxygen",
+    "value": 3.6,
+    "unit": "mg/L",
+    "location": "Gungahlin Pond",
+    "time": "2026-05-16 12:20:12 am",
+    "status": "Open"
+  },
+  {
+    "id": 202,
+    "title": "High E. coli",
+    "severity": "High",
+    "parameter": "E. coli",
+    "value": 646,
+    "unit": "CFU/100mL",
+    "location": "Gungahlin Pond",
+    "time": "2026-05-16 12:20:12 am",
+    "status": "Open"
+  },
+  {
+    "id": 302,
+    "title": "Abnormal pH",
+    "severity": "Moderate",
+    "parameter": "pH",
+    "value": 5.8,
+    "unit": "",
+    "location": "Gungahlin Pond",
+    "time": "2026-05-16 12:20:12 am",
+    "status": "Open"
+  }
+]

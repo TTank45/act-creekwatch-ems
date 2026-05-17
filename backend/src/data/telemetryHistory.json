@@ -1,702 +1,2669 @@
 [
   {
-    "timestamp": "2026-05-05 8:10:35 pm",
+    "timestamp": "2026-05-13 1:56:53 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.5,
+    "turbidity": 5.3,
+    "oxygen": 8.3
+  },
+  {
+    "timestamp": "2026-05-13 1:56:53 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.5,
+    "turbidity": 6,
+    "oxygen": 7.9
+  },
+  {
+    "timestamp": "2026-05-13 1:56:53 pm",
     "siteName": "Gungahlin Pond",
-    "ph": 7.3,
-    "turbidity": 2.1,
+    "ph": 6.6,
+    "turbidity": 5.1,
     "oxygen": 7.3
   },
   {
-    "timestamp": "2026-05-05 8:10:45 pm",
+    "timestamp": "2026-05-12 1:57:21 pm",
     "siteName": "Yarralumla Creek",
-    "ph": 7.4,
-    "turbidity": 4,
-    "oxygen": 7.9
-  },
-  {
-    "timestamp": "2026-05-05 8:10:45 pm",
-    "siteName": "Molonglo River",
-    "ph": 6.9,
-    "turbidity": 1.4,
-    "oxygen": 7.6
-  },
-  {
-    "timestamp": "2026-05-05 8:10:45 pm",
-    "siteName": "Gungahlin Pond",
     "ph": 8,
-    "turbidity": 5.7,
-    "oxygen": 8.5
-  },
-  {
-    "timestamp": "2026-05-05 8:10:55 pm",
-    "siteName": "Yarralumla Creek",
-    "ph": 7.1,
-    "turbidity": 1.7,
-    "oxygen": 7.8
-  },
-  {
-    "timestamp": "2026-05-05 8:10:55 pm",
-    "siteName": "Molonglo River",
-    "ph": 6.5,
-    "turbidity": 5.6,
-    "oxygen": 7.9
-  },
-  {
-    "timestamp": "2026-05-05 8:10:55 pm",
-    "siteName": "Gungahlin Pond",
-    "ph": 7.3,
-    "turbidity": 4.1,
-    "oxygen": 7.8
-  },
-  {
-    "timestamp": "2026-05-05 8:11:05 pm",
-    "siteName": "Yarralumla Creek",
-    "ph": 7.4,
-    "turbidity": 4.8,
-    "oxygen": 8.9
-  },
-  {
-    "timestamp": "2026-05-05 8:11:05 pm",
-    "siteName": "Molonglo River",
-    "ph": 7.6,
-    "turbidity": 3.7,
-    "oxygen": 8.1
-  },
-  {
-    "timestamp": "2026-05-05 8:11:05 pm",
-    "siteName": "Gungahlin Pond",
-    "ph": 7.8,
-    "turbidity": 1.7,
+    "turbidity": 3.4,
     "oxygen": 8.6
   },
   {
-    "timestamp": "2026-05-05 8:11:15 pm",
-    "siteName": "Yarralumla Creek",
-    "ph": 6.7,
-    "turbidity": 2.1,
-    "oxygen": 8
-  },
-  {
-    "timestamp": "2026-05-05 8:11:15 pm",
+    "timestamp": "2026-05-11 1:57:21 pm",
     "siteName": "Molonglo River",
-    "ph": 6.9,
-    "turbidity": 3.6,
+    "ph": 7.9,
+    "turbidity": 4,
+    "oxygen": 7.3
+  },
+  {
+    "timestamp": "2026-05-13 1:57:21 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.6,
+    "turbidity": 2,
     "oxygen": 8
   },
   {
-    "timestamp": "2026-05-05 8:11:15 pm",
-    "siteName": "Gungahlin Pond",
-    "ph": 7,
-    "turbidity": 5.1,
+    "timestamp": "2026-05-12 1:57:31 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 8,
+    "turbidity": 1.7,
     "oxygen": 8.4
   },
   {
-    "timestamp": "2026-05-05 8:11:25 pm",
-    "siteName": "Yarralumla Creek",
-    "ph": 7.7,
-    "turbidity": 3.1,
-    "oxygen": 7.3
-  },
-  {
-    "timestamp": "2026-05-05 8:11:25 pm",
+    "timestamp": "2026-05-12 1:57:31 pm",
     "siteName": "Molonglo River",
-    "ph": 6.8,
-    "turbidity": 3.6,
-    "oxygen": 8.2
-  },
-  {
-    "timestamp": "2026-05-05 8:11:25 pm",
-    "siteName": "Gungahlin Pond",
-    "ph": 7.9,
-    "turbidity": 2,
+    "ph": 8,
+    "turbidity": 1.2,
     "oxygen": 8.8
   },
   {
-    "timestamp": "2026-05-05 8:11:35 pm",
-    "siteName": "Yarralumla Creek",
-    "ph": 7,
-    "turbidity": 3.5,
-    "oxygen": 7.4
+    "timestamp": "2026-05-13 1:57:31 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.6,
+    "turbidity": 4.3,
+    "oxygen": 8.1
   },
   {
-    "timestamp": "2026-05-05 8:11:35 pm",
+    "timestamp": "2026-05-12 1:57:41 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 8,
+    "turbidity": 4.4,
+    "oxygen": 8
+  },
+  {
+    "timestamp": "2026-05-11 1:57:41 pm",
+    "siteName": "Molonglo River",
+    "ph": 6.6,
+    "turbidity": 1.5,
+    "oxygen": 8.7
+  },
+  {
+    "timestamp": "2026-05-12 1:57:41 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.4,
+    "turbidity": 3.5,
+    "oxygen": 7.3
+  },
+  {
+    "timestamp": "2026-05-12 1:57:51 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.2,
+    "turbidity": 1.3,
+    "oxygen": 8.5
+  },
+  {
+    "timestamp": "2026-05-11 1:57:51 pm",
+    "siteName": "Molonglo River",
+    "ph": 8,
+    "turbidity": 3.3,
+    "oxygen": 7.8
+  },
+  {
+    "timestamp": "2026-05-11 1:57:51 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 6.6,
+    "turbidity": 1.7,
+    "oxygen": 8.4
+  },
+  {
+    "timestamp": "2026-05-13 1:58:01 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.1,
+    "turbidity": 4,
+    "oxygen": 7.3
+  },
+  {
+    "timestamp": "2026-05-11 1:58:01 pm",
     "siteName": "Molonglo River",
     "ph": 6.8,
-    "turbidity": 3.2,
-    "oxygen": 8
+    "turbidity": 1.7,
+    "oxygen": 7.5
   },
   {
-    "timestamp": "2026-05-05 8:11:35 pm",
+    "timestamp": "2026-05-11 1:58:01 pm",
     "siteName": "Gungahlin Pond",
-    "ph": 7.5,
-    "turbidity": 1.4,
-    "oxygen": 8
-  },
-  {
-    "timestamp": "2026-05-05 8:11:45 pm",
-    "siteName": "Yarralumla Creek",
-    "ph": 6.5,
-    "turbidity": 5.6,
-    "oxygen": 7.3
-  },
-  {
-    "timestamp": "2026-05-05 8:11:45 pm",
-    "siteName": "Molonglo River",
-    "ph": 6.9,
-    "turbidity": 3.1,
-    "oxygen": 7.3
-  },
-  {
-    "timestamp": "2026-05-05 8:11:45 pm",
-    "siteName": "Gungahlin Pond",
-    "ph": 6.9,
-    "turbidity": 1.3,
-    "oxygen": 7.3
-  },
-  {
-    "timestamp": "2026-05-05 8:11:55 pm",
-    "siteName": "Yarralumla Creek",
-    "ph": 7.4,
-    "turbidity": 3.8,
-    "oxygen": 7.4
-  },
-  {
-    "timestamp": "2026-05-05 8:11:55 pm",
-    "siteName": "Molonglo River",
-    "ph": 7.5,
-    "turbidity": 5.6,
-    "oxygen": 8.9
-  },
-  {
-    "timestamp": "2026-05-05 8:11:55 pm",
-    "siteName": "Gungahlin Pond",
-    "ph": 7.1,
-    "turbidity": 5.2,
+    "ph": 7.2,
+    "turbidity": 4.9,
     "oxygen": 7.1
   },
   {
-    "timestamp": "2026-05-05 8:12:05 pm",
+    "timestamp": "2026-05-12 1:58:11 pm",
     "siteName": "Yarralumla Creek",
-    "ph": 6.8,
+    "ph": 7.7,
+    "turbidity": 5.3,
+    "oxygen": 7.8
+  },
+  {
+    "timestamp": "2026-05-13 1:58:11 pm",
+    "siteName": "Molonglo River",
+    "ph": 6.6,
     "turbidity": 2.6,
-    "oxygen": 9
+    "oxygen": 7.6
   },
   {
-    "timestamp": "2026-05-05 8:12:05 pm",
-    "siteName": "Molonglo River",
-    "ph": 7.3,
-    "turbidity": 4.7,
-    "oxygen": 8.6
-  },
-  {
-    "timestamp": "2026-05-05 8:12:05 pm",
+    "timestamp": "2026-05-11 1:58:11 pm",
     "siteName": "Gungahlin Pond",
-    "ph": 6.7,
-    "turbidity": 5.7,
-    "oxygen": 7.9
-  },
-  {
-    "timestamp": "2026-05-05 8:12:15 pm",
-    "siteName": "Yarralumla Creek",
-    "ph": 6.8,
-    "turbidity": 2.9,
-    "oxygen": 7.7
-  },
-  {
-    "timestamp": "2026-05-05 8:12:15 pm",
-    "siteName": "Molonglo River",
-    "ph": 7.3,
+    "ph": 6.6,
     "turbidity": 3.9,
     "oxygen": 7.7
   },
   {
-    "timestamp": "2026-05-05 8:12:15 pm",
-    "siteName": "Gungahlin Pond",
-    "ph": 7.3,
-    "turbidity": 5.1,
-    "oxygen": 7.7
-  },
-  {
-    "timestamp": "2026-05-05 8:12:25 pm",
+    "timestamp": "2026-05-13 1:58:21 pm",
     "siteName": "Yarralumla Creek",
-    "ph": 7.8,
-    "turbidity": 4.1,
-    "oxygen": 7.8
-  },
-  {
-    "timestamp": "2026-05-05 8:12:25 pm",
-    "siteName": "Molonglo River",
-    "ph": 7.3,
-    "turbidity": 3.5,
-    "oxygen": 8.2
-  },
-  {
-    "timestamp": "2026-05-05 8:12:25 pm",
-    "siteName": "Gungahlin Pond",
-    "ph": 7.9,
-    "turbidity": 1,
-    "oxygen": 7.1
-  },
-  {
-    "timestamp": "2026-05-05 8:12:35 pm",
-    "siteName": "Yarralumla Creek",
-    "ph": 7.6,
-    "turbidity": 3.1,
-    "oxygen": 8.2
-  },
-  {
-    "timestamp": "2026-05-05 8:12:35 pm",
-    "siteName": "Molonglo River",
-    "ph": 7.1,
-    "turbidity": 5.6,
-    "oxygen": 8.8
-  },
-  {
-    "timestamp": "2026-05-05 8:12:35 pm",
-    "siteName": "Gungahlin Pond",
-    "ph": 6.7,
-    "turbidity": 5.5,
-    "oxygen": 9
-  },
-  {
-    "timestamp": "2026-05-05 8:12:45 pm",
-    "siteName": "Yarralumla Creek",
-    "ph": 7.8,
-    "turbidity": 2.6,
-    "oxygen": 7.7
-  },
-  {
-    "timestamp": "2026-05-05 8:12:45 pm",
-    "siteName": "Molonglo River",
-    "ph": 6.7,
-    "turbidity": 5.3,
-    "oxygen": 7.1
-  },
-  {
-    "timestamp": "2026-05-05 8:12:45 pm",
-    "siteName": "Gungahlin Pond",
-    "ph": 6.8,
-    "turbidity": 4.9,
-    "oxygen": 7.4
-  },
-  {
-    "timestamp": "2026-05-05 8:12:55 pm",
-    "siteName": "Yarralumla Creek",
-    "ph": 7.8,
-    "turbidity": 2.2,
-    "oxygen": 7.4
-  },
-  {
-    "timestamp": "2026-05-05 8:12:55 pm",
-    "siteName": "Molonglo River",
-    "ph": 7.7,
-    "turbidity": 6,
+    "ph": 6.9,
+    "turbidity": 2.4,
     "oxygen": 7.2
   },
   {
-    "timestamp": "2026-05-05 8:12:55 pm",
-    "siteName": "Gungahlin Pond",
-    "ph": 7.2,
-    "turbidity": 4.2,
-    "oxygen": 8.1
-  },
-  {
-    "timestamp": "2026-05-05 8:13:05 pm",
-    "siteName": "Yarralumla Creek",
-    "ph": 7.7,
-    "turbidity": 4.2,
-    "oxygen": 8.9
-  },
-  {
-    "timestamp": "2026-05-05 8:13:05 pm",
+    "timestamp": "2026-05-12 1:58:21 pm",
     "siteName": "Molonglo River",
-    "ph": 7.5,
+    "ph": 7.9,
     "turbidity": 4,
-    "oxygen": 8.6
+    "oxygen": 7.6
   },
   {
-    "timestamp": "2026-05-05 8:13:05 pm",
+    "timestamp": "2026-05-12 1:58:21 pm",
     "siteName": "Gungahlin Pond",
-    "ph": 7.5,
-    "turbidity": 5.4,
-    "oxygen": 8.7
-  },
-  {
-    "timestamp": "2026-05-05 8:13:15 pm",
-    "siteName": "Yarralumla Creek",
-    "ph": 7.5,
-    "turbidity": 5.2,
-    "oxygen": 8.4
-  },
-  {
-    "timestamp": "2026-05-05 8:13:15 pm",
-    "siteName": "Molonglo River",
-    "ph": 7,
-    "turbidity": 1.6,
-    "oxygen": 8.7
-  },
-  {
-    "timestamp": "2026-05-05 8:13:15 pm",
-    "siteName": "Gungahlin Pond",
-    "ph": 6.7,
+    "ph": 7.9,
     "turbidity": 3.7,
-    "oxygen": 7
+    "oxygen": 7.7
   },
   {
-    "timestamp": "2026-05-05 8:13:25 pm",
+    "timestamp": "2026-05-13 1:58:31 pm",
     "siteName": "Yarralumla Creek",
-    "ph": 7.4,
-    "turbidity": 2.5,
+    "ph": 7.7,
+    "turbidity": 4.3,
+    "oxygen": 8.2
+  },
+  {
+    "timestamp": "2026-05-13 1:58:31 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.2,
+    "turbidity": 4.3,
+    "oxygen": 7.8
+  },
+  {
+    "timestamp": "2026-05-12 1:58:31 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.9,
+    "turbidity": 3.7,
+    "oxygen": 7.6
+  },
+  {
+    "timestamp": "2026-05-13 1:58:41 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.8,
+    "turbidity": 4.2,
     "oxygen": 7.2
   },
   {
-    "timestamp": "2026-05-05 8:13:25 pm",
+    "timestamp": "2026-05-11 1:58:41 pm",
     "siteName": "Molonglo River",
     "ph": 7,
     "turbidity": 2.9,
-    "oxygen": 8.1
-  },
-  {
-    "timestamp": "2026-05-05 8:13:25 pm",
-    "siteName": "Gungahlin Pond",
-    "ph": 6.6,
-    "turbidity": 5.1,
-    "oxygen": 7.6
-  },
-  {
-    "timestamp": "2026-05-05 8:13:35 pm",
-    "siteName": "Yarralumla Creek",
-    "ph": 6.6,
-    "turbidity": 3.4,
-    "oxygen": 7.3
-  },
-  {
-    "timestamp": "2026-05-05 8:13:35 pm",
-    "siteName": "Molonglo River",
-    "ph": 6.8,
-    "turbidity": 1.8,
-    "oxygen": 8.9
-  },
-  {
-    "timestamp": "2026-05-05 8:13:35 pm",
-    "siteName": "Gungahlin Pond",
-    "ph": 7.4,
-    "turbidity": 1.1,
-    "oxygen": 8.5
-  },
-  {
-    "timestamp": "2026-05-05 8:13:45 pm",
-    "siteName": "Yarralumla Creek",
-    "ph": 7,
-    "turbidity": 2.5,
-    "oxygen": 8
-  },
-  {
-    "timestamp": "2026-05-05 8:13:45 pm",
-    "siteName": "Molonglo River",
-    "ph": 7.2,
-    "turbidity": 1.7,
-    "oxygen": 8.8
-  },
-  {
-    "timestamp": "2026-05-05 8:13:45 pm",
-    "siteName": "Gungahlin Pond",
-    "ph": 6.5,
-    "turbidity": 4.6,
-    "oxygen": 7.6
-  },
-  {
-    "timestamp": "2026-05-05 8:13:55 pm",
-    "siteName": "Yarralumla Creek",
-    "ph": 7.2,
-    "turbidity": 1.5,
-    "oxygen": 8.7
-  },
-  {
-    "timestamp": "2026-05-05 8:13:55 pm",
-    "siteName": "Molonglo River",
-    "ph": 6.6,
-    "turbidity": 4.4,
-    "oxygen": 7.4
-  },
-  {
-    "timestamp": "2026-05-05 8:13:55 pm",
-    "siteName": "Gungahlin Pond",
-    "ph": 7.9,
-    "turbidity": 5.5,
-    "oxygen": 8
-  },
-  {
-    "timestamp": "2026-05-05 8:14:05 pm",
-    "siteName": "Yarralumla Creek",
-    "ph": 7.2,
-    "turbidity": 1.5,
-    "oxygen": 8.2
-  },
-  {
-    "timestamp": "2026-05-05 8:14:05 pm",
-    "siteName": "Molonglo River",
-    "ph": 7,
-    "turbidity": 4.6,
     "oxygen": 7.9
   },
   {
-    "timestamp": "2026-05-05 8:14:05 pm",
+    "timestamp": "2026-05-11 1:58:41 pm",
     "siteName": "Gungahlin Pond",
     "ph": 7.7,
-    "turbidity": 2.9,
-    "oxygen": 8.3
-  },
-  {
-    "timestamp": "2026-05-05 8:14:15 pm",
-    "siteName": "Yarralumla Creek",
-    "ph": 6.6,
-    "turbidity": 2.6,
-    "oxygen": 8
-  },
-  {
-    "timestamp": "2026-05-05 8:14:15 pm",
-    "siteName": "Molonglo River",
-    "ph": 7.7,
-    "turbidity": 4,
-    "oxygen": 7.6
-  },
-  {
-    "timestamp": "2026-05-05 8:14:15 pm",
-    "siteName": "Gungahlin Pond",
-    "ph": 7,
-    "turbidity": 2.6,
-    "oxygen": 7
-  },
-  {
-    "timestamp": "2026-05-05 8:14:25 pm",
-    "siteName": "Yarralumla Creek",
-    "ph": 6.9,
-    "turbidity": 3.2,
-    "oxygen": 7.8
-  },
-  {
-    "timestamp": "2026-05-05 8:14:25 pm",
-    "siteName": "Molonglo River",
-    "ph": 6.6,
-    "turbidity": 4.7,
-    "oxygen": 7.4
-  },
-  {
-    "timestamp": "2026-05-05 8:14:25 pm",
-    "siteName": "Gungahlin Pond",
-    "ph": 6.6,
-    "turbidity": 5,
-    "oxygen": 7.9
-  },
-  {
-    "timestamp": "2026-05-05 8:14:35 pm",
-    "siteName": "Yarralumla Creek",
-    "ph": 8,
-    "turbidity": 3.3,
-    "oxygen": 8.7
-  },
-  {
-    "timestamp": "2026-05-05 8:14:35 pm",
-    "siteName": "Molonglo River",
-    "ph": 7.4,
-    "turbidity": 5.2,
-    "oxygen": 7.8
-  },
-  {
-    "timestamp": "2026-05-05 8:14:35 pm",
-    "siteName": "Gungahlin Pond",
-    "ph": 6.6,
-    "turbidity": 5.3,
-    "oxygen": 8.2
-  },
-  {
-    "timestamp": "2026-05-05 8:14:45 pm",
-    "siteName": "Yarralumla Creek",
-    "ph": 6.8,
-    "turbidity": 4.3,
-    "oxygen": 7.6
-  },
-  {
-    "timestamp": "2026-05-05 8:14:45 pm",
-    "siteName": "Molonglo River",
-    "ph": 6.9,
-    "turbidity": 2.8,
-    "oxygen": 7.5
-  },
-  {
-    "timestamp": "2026-05-05 8:14:45 pm",
-    "siteName": "Gungahlin Pond",
-    "ph": 6.7,
-    "turbidity": 4.3,
-    "oxygen": 8.4
-  },
-  {
-    "timestamp": "2026-05-05 8:14:55 pm",
-    "siteName": "Yarralumla Creek",
-    "ph": 6.6,
-    "turbidity": 4.7,
-    "oxygen": 8.7
-  },
-  {
-    "timestamp": "2026-05-05 8:14:55 pm",
-    "siteName": "Molonglo River",
-    "ph": 7.1,
-    "turbidity": 2.8,
-    "oxygen": 8.9
-  },
-  {
-    "timestamp": "2026-05-05 8:14:55 pm",
-    "siteName": "Gungahlin Pond",
-    "ph": 7.9,
-    "turbidity": 5.1,
-    "oxygen": 7.4
-  },
-  {
-    "timestamp": "2026-05-05 8:15:05 pm",
-    "siteName": "Yarralumla Creek",
-    "ph": 6.6,
-    "turbidity": 4,
-    "oxygen": 8.6
-  },
-  {
-    "timestamp": "2026-05-05 8:15:05 pm",
-    "siteName": "Molonglo River",
-    "ph": 6.5,
-    "turbidity": 5.7,
-    "oxygen": 8.1
-  },
-  {
-    "timestamp": "2026-05-05 8:15:05 pm",
-    "siteName": "Gungahlin Pond",
-    "ph": 7.6,
-    "turbidity": 1.3,
-    "oxygen": 8.2
-  },
-  {
-    "timestamp": "2026-05-05 8:15:15 pm",
-    "siteName": "Yarralumla Creek",
-    "ph": 6.8,
-    "turbidity": 2.8,
-    "oxygen": 8.9
-  },
-  {
-    "timestamp": "2026-05-05 8:15:15 pm",
-    "siteName": "Molonglo River",
-    "ph": 6.9,
-    "turbidity": 1.7,
-    "oxygen": 9
-  },
-  {
-    "timestamp": "2026-05-05 8:15:15 pm",
-    "siteName": "Gungahlin Pond",
-    "ph": 7.1,
     "turbidity": 2.3,
     "oxygen": 8.3
   },
   {
-    "timestamp": "2026-05-05 8:15:26 pm",
+    "timestamp": "2026-05-11 1:58:51 pm",
     "siteName": "Yarralumla Creek",
     "ph": 7.3,
-    "turbidity": 4,
+    "turbidity": 3.6,
+    "oxygen": 8.6
+  },
+  {
+    "timestamp": "2026-05-13 1:58:51 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.9,
+    "turbidity": 5.3,
     "oxygen": 8.3
   },
   {
-    "timestamp": "2026-05-05 8:15:26 pm",
-    "siteName": "Molonglo River",
-    "ph": 7.2,
-    "turbidity": 3.5,
-    "oxygen": 8.9
-  },
-  {
-    "timestamp": "2026-05-05 8:15:26 pm",
+    "timestamp": "2026-05-11 1:58:51 pm",
     "siteName": "Gungahlin Pond",
-    "ph": 7,
-    "turbidity": 1.8,
+    "ph": 6.9,
+    "turbidity": 5.8,
     "oxygen": 7.8
   },
   {
-    "timestamp": "2026-05-05 8:15:36 pm",
+    "timestamp": "2026-05-13 1:59:01 pm",
     "siteName": "Yarralumla Creek",
-    "ph": 6.5,
-    "turbidity": 2.5,
-    "oxygen": 8.3
+    "ph": 6.8,
+    "turbidity": 1.3,
+    "oxygen": 7.9
   },
   {
-    "timestamp": "2026-05-05 8:15:36 pm",
+    "timestamp": "2026-05-13 1:59:01 pm",
     "siteName": "Molonglo River",
+    "ph": 6.6,
+    "turbidity": 4,
+    "oxygen": 8.7
+  },
+  {
+    "timestamp": "2026-05-11 1:59:01 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.5,
+    "turbidity": 3.6,
+    "oxygen": 7
+  },
+  {
+    "timestamp": "2026-05-12 1:59:11 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.4,
+    "turbidity": 2.3,
+    "oxygen": 7.1
+  },
+  {
+    "timestamp": "2026-05-11 1:59:11 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.6,
+    "turbidity": 4.2,
+    "oxygen": 8.2
+  },
+  {
+    "timestamp": "2026-05-12 1:59:11 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.3,
+    "turbidity": 3.7,
+    "oxygen": 7.4
+  },
+  {
+    "timestamp": "2026-05-11 1:59:21 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.2,
+    "turbidity": 5.3,
+    "oxygen": 7.7
+  },
+  {
+    "timestamp": "2026-05-12 1:59:21 pm",
+    "siteName": "Molonglo River",
+    "ph": 6.9,
+    "turbidity": 4.9,
+    "oxygen": 7.6
+  },
+  {
+    "timestamp": "2026-05-11 1:59:21 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.9,
+    "turbidity": 1.2,
+    "oxygen": 7.6
+  },
+  {
+    "timestamp": "2026-05-12 1:59:31 pm",
+    "siteName": "Yarralumla Creek",
     "ph": 7.7,
+    "turbidity": 3.5,
+    "oxygen": 7.9
+  },
+  {
+    "timestamp": "2026-05-13 1:59:31 pm",
+    "siteName": "Molonglo River",
+    "ph": 6.6,
+    "turbidity": 4.8,
+    "oxygen": 8.8
+  },
+  {
+    "timestamp": "2026-05-11 1:59:31 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.9,
+    "turbidity": 2.8,
+    "oxygen": 7.3
+  },
+  {
+    "timestamp": "2026-05-13 1:59:41 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 6.6,
+    "turbidity": 3.7,
+    "oxygen": 7.3
+  },
+  {
+    "timestamp": "2026-05-13 1:59:41 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.6,
+    "turbidity": 6,
+    "oxygen": 7.7
+  },
+  {
+    "timestamp": "2026-05-12 1:59:41 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.9,
+    "turbidity": 2.3,
+    "oxygen": 8.2
+  },
+  {
+    "timestamp": "2026-05-12 1:59:51 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.9,
+    "turbidity": 2.6,
+    "oxygen": 8.9
+  },
+  {
+    "timestamp": "2026-05-12 1:59:51 pm",
+    "siteName": "Molonglo River",
+    "ph": 6.7,
     "turbidity": 3.6,
     "oxygen": 8
   },
   {
-    "timestamp": "2026-05-05 8:15:36 pm",
+    "timestamp": "2026-05-12 1:59:51 pm",
     "siteName": "Gungahlin Pond",
-    "ph": 7.4,
-    "turbidity": 4.1,
-    "oxygen": 8.9
+    "ph": 7.2,
+    "turbidity": 3.6,
+    "oxygen": 8.4
   },
   {
-    "timestamp": "2026-05-05 8:15:46 pm",
+    "timestamp": "2026-05-13 2:00:01 pm",
     "siteName": "Yarralumla Creek",
-    "ph": 7.3,
-    "turbidity": 1.2,
-    "oxygen": 8.9
+    "ph": 7.8,
+    "turbidity": 5.3,
+    "oxygen": 9
   },
   {
-    "timestamp": "2026-05-05 8:15:46 pm",
+    "timestamp": "2026-05-11 2:00:01 pm",
     "siteName": "Molonglo River",
-    "ph": 7.3,
+    "ph": 7.7,
     "turbidity": 3.9,
+    "oxygen": 8.3
+  },
+  {
+    "timestamp": "2026-05-13 2:00:01 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.9,
+    "turbidity": 1.4,
+    "oxygen": 8.7
+  },
+  {
+    "timestamp": "2026-05-12 2:00:11 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 6.9,
+    "turbidity": 5.2,
     "oxygen": 8
   },
   {
-    "timestamp": "2026-05-05 8:15:46 pm",
+    "timestamp": "2026-05-11 2:00:11 pm",
+    "siteName": "Molonglo River",
+    "ph": 6.7,
+    "turbidity": 5.4,
+    "oxygen": 7.1
+  },
+  {
+    "timestamp": "2026-05-11 2:00:11 pm",
     "siteName": "Gungahlin Pond",
     "ph": 7.5,
+    "turbidity": 3,
+    "oxygen": 8.9
+  },
+  {
+    "timestamp": "2026-05-13 2:00:21 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 6.6,
+    "turbidity": 4.6,
+    "oxygen": 7.6
+  },
+  {
+    "timestamp": "2026-05-12 2:00:21 pm",
+    "siteName": "Molonglo River",
+    "ph": 8,
+    "turbidity": 2.6,
+    "oxygen": 8.9
+  },
+  {
+    "timestamp": "2026-05-12 2:00:21 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.4,
+    "turbidity": 3.1,
+    "oxygen": 7.7
+  },
+  {
+    "timestamp": "2026-05-11 2:00:31 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.9,
+    "turbidity": 5.7,
+    "oxygen": 7.3
+  },
+  {
+    "timestamp": "2026-05-13 2:00:31 pm",
+    "siteName": "Molonglo River",
+    "ph": 6.5,
+    "turbidity": 4.7,
+    "oxygen": 8.1
+  },
+  {
+    "timestamp": "2026-05-13 2:00:31 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7,
+    "turbidity": 5.7,
+    "oxygen": 8
+  },
+  {
+    "timestamp": "2026-05-13 2:00:41 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.8,
+    "turbidity": 4.5,
+    "oxygen": 7.2
+  },
+  {
+    "timestamp": "2026-05-12 2:00:41 pm",
+    "siteName": "Molonglo River",
+    "ph": 6.6,
+    "turbidity": 1.4,
+    "oxygen": 9
+  },
+  {
+    "timestamp": "2026-05-13 2:00:41 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7,
+    "turbidity": 3.6,
+    "oxygen": 8.9
+  },
+  {
+    "timestamp": "2026-05-11 2:00:51 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.3,
+    "turbidity": 4.1,
+    "oxygen": 8.6
+  },
+  {
+    "timestamp": "2026-05-11 2:00:51 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.4,
+    "turbidity": 4.8,
+    "oxygen": 7.7
+  },
+  {
+    "timestamp": "2026-05-11 2:00:51 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.8,
+    "turbidity": 1.7,
+    "oxygen": 7.5
+  },
+  {
+    "timestamp": "2026-05-11 2:01:01 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.1,
+    "turbidity": 3.5,
+    "oxygen": 7.1
+  },
+  {
+    "timestamp": "2026-05-11 2:01:01 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.2,
+    "turbidity": 4.7,
+    "oxygen": 8.6
+  },
+  {
+    "timestamp": "2026-05-11 2:01:01 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.4,
+    "turbidity": 4.2,
+    "oxygen": 8.3
+  },
+  {
+    "timestamp": "2026-05-13 2:01:11 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.1,
+    "turbidity": 3.8,
+    "oxygen": 8.9
+  },
+  {
+    "timestamp": "2026-05-12 2:01:11 pm",
+    "siteName": "Molonglo River",
+    "ph": 6.8,
+    "turbidity": 5.7,
+    "oxygen": 8.1
+  },
+  {
+    "timestamp": "2026-05-13 2:01:11 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.1,
+    "turbidity": 1.5,
+    "oxygen": 7.1
+  },
+  {
+    "timestamp": "2026-05-12 2:01:21 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.9,
+    "turbidity": 3.5,
+    "oxygen": 8
+  },
+  {
+    "timestamp": "2026-05-13 2:01:21 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.5,
+    "turbidity": 5.4,
+    "oxygen": 8
+  },
+  {
+    "timestamp": "2026-05-12 2:01:21 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 6.6,
+    "turbidity": 3.3,
+    "oxygen": 8.3
+  },
+  {
+    "timestamp": "2026-05-12 2:01:31 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.9,
+    "turbidity": 5.9,
+    "oxygen": 8.3
+  },
+  {
+    "timestamp": "2026-05-12 2:01:31 pm",
+    "siteName": "Molonglo River",
+    "ph": 6.5,
+    "turbidity": 5.9,
+    "oxygen": 7.6
+  },
+  {
+    "timestamp": "2026-05-12 2:01:31 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.4,
+    "turbidity": 2.5,
+    "oxygen": 8
+  },
+  {
+    "timestamp": "2026-05-11 2:01:41 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 8,
+    "turbidity": 5,
+    "oxygen": 8.6
+  },
+  {
+    "timestamp": "2026-05-12 2:01:41 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.4,
+    "turbidity": 3.7,
+    "oxygen": 7.8
+  },
+  {
+    "timestamp": "2026-05-12 2:01:41 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 6.7,
+    "turbidity": 5.9,
+    "oxygen": 7.8
+  },
+  {
+    "timestamp": "2026-05-12 2:01:51 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.6,
+    "turbidity": 4.1,
+    "oxygen": 7.2
+  },
+  {
+    "timestamp": "2026-05-12 2:01:51 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.4,
+    "turbidity": 2.2,
+    "oxygen": 8.9
+  },
+  {
+    "timestamp": "2026-05-12 2:01:51 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.9,
+    "turbidity": 5.7,
+    "oxygen": 7.6
+  },
+  {
+    "timestamp": "2026-05-12 2:02:01 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.9,
+    "turbidity": 5.6,
+    "oxygen": 7.8
+  },
+  {
+    "timestamp": "2026-05-13 2:02:01 pm",
+    "siteName": "Molonglo River",
+    "ph": 6.6,
+    "turbidity": 5.4,
+    "oxygen": 8.3
+  },
+  {
+    "timestamp": "2026-05-11 2:02:01 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 6.9,
+    "turbidity": 5.2,
+    "oxygen": 7.7
+  },
+  {
+    "timestamp": "2026-05-12 2:02:11 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.1,
     "turbidity": 1.7,
     "oxygen": 8.5
   },
   {
-    "timestamp": "2026-05-05 8:15:56 pm",
-    "siteName": "Yarralumla Creek",
-    "ph": 6.8,
-    "turbidity": 4,
-    "oxygen": 7.7
+    "timestamp": "2026-05-13 2:02:11 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.9,
+    "turbidity": 5,
+    "oxygen": 7.5
   },
   {
-    "timestamp": "2026-05-05 8:15:56 pm",
+    "timestamp": "2026-05-13 2:02:11 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 6.8,
+    "turbidity": 2,
+    "oxygen": 7.2
+  },
+  {
+    "timestamp": "2026-05-13 2:02:21 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.2,
+    "turbidity": 2.3,
+    "oxygen": 8.6
+  },
+  {
+    "timestamp": "2026-05-13 2:02:21 pm",
     "siteName": "Molonglo River",
+    "ph": 7.1,
+    "turbidity": 2.1,
+    "oxygen": 8.3
+  },
+  {
+    "timestamp": "2026-05-12 2:02:21 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 8,
+    "turbidity": 4.8,
+    "oxygen": 8.2
+  },
+  {
+    "timestamp": "2026-05-11 2:02:31 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.7,
+    "turbidity": 4.3,
+    "oxygen": 7.9
+  },
+  {
+    "timestamp": "2026-05-11 2:02:31 pm",
+    "siteName": "Molonglo River",
+    "ph": 6.6,
+    "turbidity": 2.6,
+    "oxygen": 7.8
+  },
+  {
+    "timestamp": "2026-05-11 2:02:31 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 6.8,
+    "turbidity": 1.4,
+    "oxygen": 8.9
+  },
+  {
+    "timestamp": "2026-05-11 2:02:41 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 8,
+    "turbidity": 6,
+    "oxygen": 8.6
+  },
+  {
+    "timestamp": "2026-05-13 2:02:41 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.2,
+    "turbidity": 3.8,
+    "oxygen": 7.2
+  },
+  {
+    "timestamp": "2026-05-13 2:02:41 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.7,
+    "turbidity": 2.8,
+    "oxygen": 8.4
+  },
+  {
+    "timestamp": "2026-05-12 2:02:51 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.4,
+    "turbidity": 1.8,
+    "oxygen": 8.8
+  },
+  {
+    "timestamp": "2026-05-11 2:02:51 pm",
+    "siteName": "Molonglo River",
+    "ph": 8,
+    "turbidity": 3.1,
+    "oxygen": 8.9
+  },
+  {
+    "timestamp": "2026-05-12 2:02:51 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.1,
+    "turbidity": 1.1,
+    "oxygen": 8.7
+  },
+  {
+    "timestamp": "2026-05-12 2:03:01 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.4,
+    "turbidity": 5,
+    "oxygen": 8.1
+  },
+  {
+    "timestamp": "2026-05-13 2:03:01 pm",
+    "siteName": "Molonglo River",
+    "ph": 8,
+    "turbidity": 1.3,
+    "oxygen": 8.8
+  },
+  {
+    "timestamp": "2026-05-12 2:03:01 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 6.7,
+    "turbidity": 3.9,
+    "oxygen": 8
+  },
+  {
+    "timestamp": "2026-05-12 2:03:11 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 6.8,
+    "turbidity": 5.3,
+    "oxygen": 8.9
+  },
+  {
+    "timestamp": "2026-05-11 2:03:11 pm",
+    "siteName": "Molonglo River",
+    "ph": 6.6,
+    "turbidity": 2.7,
+    "oxygen": 8.6
+  },
+  {
+    "timestamp": "2026-05-13 2:03:11 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.4,
+    "turbidity": 3.7,
+    "oxygen": 7.2
+  },
+  {
+    "timestamp": "2026-05-13 2:03:21 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 6.8,
+    "turbidity": 2.4,
+    "oxygen": 8
+  },
+  {
+    "timestamp": "2026-05-13 2:03:21 pm",
+    "siteName": "Molonglo River",
+    "ph": 6.6,
+    "turbidity": 6,
+    "oxygen": 8.9
+  },
+  {
+    "timestamp": "2026-05-13 2:03:21 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 6.7,
+    "turbidity": 1.7,
+    "oxygen": 8.7
+  },
+  {
+    "timestamp": "2026-05-12 2:03:31 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.4,
+    "turbidity": 3.4,
+    "oxygen": 7.8
+  },
+  {
+    "timestamp": "2026-05-11 2:03:31 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.6,
+    "turbidity": 5.9,
+    "oxygen": 8.1
+  },
+  {
+    "timestamp": "2026-05-12 2:03:31 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.9,
+    "turbidity": 1.7,
+    "oxygen": 8.7
+  },
+  {
+    "timestamp": "2026-05-12 2:03:41 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.8,
+    "turbidity": 3.5,
+    "oxygen": 8.1
+  },
+  {
+    "timestamp": "2026-05-13 2:03:41 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.9,
+    "turbidity": 4.9,
+    "oxygen": 7.3
+  },
+  {
+    "timestamp": "2026-05-11 2:03:41 pm",
+    "siteName": "Gungahlin Pond",
     "ph": 6.5,
+    "turbidity": 5.5,
+    "oxygen": 8.5
+  },
+  {
+    "timestamp": "2026-05-11 2:03:51 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 6.6,
+    "turbidity": 2.1,
+    "oxygen": 8.3
+  },
+  {
+    "timestamp": "2026-05-12 2:03:51 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.8,
+    "turbidity": 2.4,
+    "oxygen": 8.2
+  },
+  {
+    "timestamp": "2026-05-11 2:03:51 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.5,
+    "turbidity": 5.9,
+    "oxygen": 8.4
+  },
+  {
+    "timestamp": "2026-05-12 2:04:01 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.1,
+    "turbidity": 2.7,
+    "oxygen": 7.6
+  },
+  {
+    "timestamp": "2026-05-11 2:04:01 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.9,
+    "turbidity": 3,
+    "oxygen": 8.3
+  },
+  {
+    "timestamp": "2026-05-13 2:04:01 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.9,
+    "turbidity": 3.9,
+    "oxygen": 8.3
+  },
+  {
+    "timestamp": "2026-05-13 2:04:11 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.9,
+    "turbidity": 4.2,
+    "oxygen": 8.9
+  },
+  {
+    "timestamp": "2026-05-12 2:04:11 pm",
+    "siteName": "Molonglo River",
+    "ph": 6.9,
+    "turbidity": 4.7,
+    "oxygen": 8.9
+  },
+  {
+    "timestamp": "2026-05-12 2:04:11 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.4,
+    "turbidity": 2.1,
+    "oxygen": 7.2
+  },
+  {
+    "timestamp": "2026-05-13 2:04:21 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 6.9,
+    "turbidity": 1.6,
+    "oxygen": 7.6
+  },
+  {
+    "timestamp": "2026-05-13 2:04:21 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.2,
+    "turbidity": 4.5,
+    "oxygen": 8
+  },
+  {
+    "timestamp": "2026-05-11 2:04:21 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 6.6,
+    "turbidity": 2,
+    "oxygen": 8.7
+  },
+  {
+    "timestamp": "2026-05-12 2:04:31 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.3,
+    "turbidity": 5.8,
+    "oxygen": 7.8
+  },
+  {
+    "timestamp": "2026-05-12 2:04:31 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.8,
+    "turbidity": 2.8,
+    "oxygen": 8.9
+  },
+  {
+    "timestamp": "2026-05-11 2:04:31 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.3,
+    "turbidity": 3.7,
+    "oxygen": 7.2
+  },
+  {
+    "timestamp": "2026-05-13 2:04:41 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 6.7,
     "turbidity": 3,
     "oxygen": 7.7
   },
   {
-    "timestamp": "2026-05-05 8:15:56 pm",
+    "timestamp": "2026-05-12 2:04:41 pm",
+    "siteName": "Molonglo River",
+    "ph": 6.8,
+    "turbidity": 1.8,
+    "oxygen": 9
+  },
+  {
+    "timestamp": "2026-05-11 2:04:41 pm",
     "siteName": "Gungahlin Pond",
-    "ph": 7.5,
-    "turbidity": 4.3,
+    "ph": 7.6,
+    "turbidity": 5.1,
+    "oxygen": 8.8
+  },
+  {
+    "timestamp": "2026-05-13 2:04:51 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 6.9,
+    "turbidity": 3.7,
+    "oxygen": 8.4
+  },
+  {
+    "timestamp": "2026-05-11 2:04:51 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.4,
+    "turbidity": 5.3,
+    "oxygen": 8.4
+  },
+  {
+    "timestamp": "2026-05-13 2:04:51 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 6.5,
+    "turbidity": 1.8,
+    "oxygen": 7.5
+  },
+  {
+    "timestamp": "2026-05-13 2:05:01 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 6.7,
+    "turbidity": 2.8,
     "oxygen": 7.1
   },
   {
-    "timestamp": "2026-05-05 8:16:06 pm",
-    "siteName": "Yarralumla Creek",
-    "ph": 7.8,
-    "turbidity": 5.1,
-    "oxygen": 8.5
+    "timestamp": "2026-05-11 2:05:01 pm",
+    "siteName": "Molonglo River",
+    "ph": 6.6,
+    "turbidity": 2.7,
+    "oxygen": 7.1
   },
   {
-    "timestamp": "2026-05-05 8:16:06 pm",
+    "timestamp": "2026-05-12 2:05:01 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.8,
+    "turbidity": 3.5,
+    "oxygen": 7.4
+  },
+  {
+    "timestamp": "2026-05-11 2:05:11 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 6.5,
+    "turbidity": 5.8,
+    "oxygen": 7.1
+  },
+  {
+    "timestamp": "2026-05-13 2:05:11 pm",
     "siteName": "Molonglo River",
+    "ph": 7.5,
+    "turbidity": 1.7,
+    "oxygen": 7.4
+  },
+  {
+    "timestamp": "2026-05-11 2:05:11 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.3,
+    "turbidity": 2.6,
+    "oxygen": 7.7
+  },
+  {
+    "timestamp": "2026-05-11 2:05:21 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 6.6,
+    "turbidity": 1.4,
+    "oxygen": 7.3
+  },
+  {
+    "timestamp": "2026-05-13 2:05:21 pm",
+    "siteName": "Molonglo River",
+    "ph": 6.8,
+    "turbidity": 1.4,
+    "oxygen": 9
+  },
+  {
+    "timestamp": "2026-05-11 2:05:21 pm",
+    "siteName": "Gungahlin Pond",
     "ph": 7.2,
-    "turbidity": 2,
+    "turbidity": 3.1,
+    "oxygen": 8.6
+  },
+  {
+    "timestamp": "2026-05-13 2:05:31 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 6.5,
+    "turbidity": 5.8,
+    "oxygen": 7.7
+  },
+  {
+    "timestamp": "2026-05-12 2:05:31 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.7,
+    "turbidity": 4,
+    "oxygen": 7.6
+  },
+  {
+    "timestamp": "2026-05-12 2:05:31 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 8,
+    "turbidity": 3.1,
+    "oxygen": 8.8
+  },
+  {
+    "timestamp": "2026-05-13 2:05:41 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 6.8,
+    "turbidity": 5.9,
+    "oxygen": 8.9
+  },
+  {
+    "timestamp": "2026-05-13 2:05:41 pm",
+    "siteName": "Molonglo River",
+    "ph": 8,
+    "turbidity": 2.9,
     "oxygen": 8.1
   },
   {
-    "timestamp": "2026-05-05 8:16:06 pm",
+    "timestamp": "2026-05-12 2:05:41 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.8,
+    "turbidity": 5,
+    "oxygen": 8.4
+  },
+  {
+    "timestamp": "2026-05-11 2:05:51 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 6.8,
+    "turbidity": 3.1,
+    "oxygen": 8
+  },
+  {
+    "timestamp": "2026-05-11 2:05:51 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.6,
+    "turbidity": 4.1,
+    "oxygen": 8.4
+  },
+  {
+    "timestamp": "2026-05-11 2:05:51 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.1,
+    "turbidity": 6,
+    "oxygen": 8.3
+  },
+  {
+    "timestamp": "2026-05-11 2:06:01 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.1,
+    "turbidity": 5.1,
+    "oxygen": 7.3
+  },
+  {
+    "timestamp": "2026-05-12 2:06:01 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.4,
+    "turbidity": 3.9,
+    "oxygen": 8.5
+  },
+  {
+    "timestamp": "2026-05-13 2:06:01 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.8,
+    "turbidity": 5.2,
+    "oxygen": 7.4
+  },
+  {
+    "timestamp": "2026-05-11 2:06:11 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.2,
+    "turbidity": 5.3,
+    "oxygen": 8.8
+  },
+  {
+    "timestamp": "2026-05-12 2:06:11 pm",
+    "siteName": "Molonglo River",
+    "ph": 7,
+    "turbidity": 4,
+    "oxygen": 7.1
+  },
+  {
+    "timestamp": "2026-05-13 2:06:11 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 6.8,
+    "turbidity": 3.5,
+    "oxygen": 7.4
+  },
+  {
+    "timestamp": "2026-05-13 2:06:21 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 6.9,
+    "turbidity": 4.3,
+    "oxygen": 8.6
+  },
+  {
+    "timestamp": "2026-05-13 2:06:21 pm",
+    "siteName": "Molonglo River",
+    "ph": 6.9,
+    "turbidity": 1.7,
+    "oxygen": 7.9
+  },
+  {
+    "timestamp": "2026-05-12 2:06:21 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 6.8,
+    "turbidity": 3.5,
+    "oxygen": 8.3
+  },
+  {
+    "timestamp": "2026-05-11 2:06:31 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.5,
+    "turbidity": 1.9,
+    "oxygen": 7.5
+  },
+  {
+    "timestamp": "2026-05-11 2:06:31 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.6,
+    "turbidity": 3.4,
+    "oxygen": 7.1
+  },
+  {
+    "timestamp": "2026-05-11 2:06:31 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.4,
+    "turbidity": 3.8,
+    "oxygen": 8.7
+  },
+  {
+    "timestamp": "2026-05-11 2:06:41 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 6.8,
+    "turbidity": 2.2,
+    "oxygen": 8.8
+  },
+  {
+    "timestamp": "2026-05-13 2:06:41 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.5,
+    "turbidity": 1.6,
+    "oxygen": 7.9
+  },
+  {
+    "timestamp": "2026-05-12 2:06:41 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.8,
+    "turbidity": 2.2,
+    "oxygen": 7.7
+  },
+  {
+    "timestamp": "2026-05-11 2:06:51 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7,
+    "turbidity": 2.8,
+    "oxygen": 9
+  },
+  {
+    "timestamp": "2026-05-11 2:06:51 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.1,
+    "turbidity": 5.6,
+    "oxygen": 7.3
+  },
+  {
+    "timestamp": "2026-05-13 2:06:51 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.8,
+    "turbidity": 3.9,
+    "oxygen": 8.4
+  },
+  {
+    "timestamp": "2026-05-11 2:07:01 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 6.6,
+    "turbidity": 4,
+    "oxygen": 7.2
+  },
+  {
+    "timestamp": "2026-05-13 2:07:01 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.8,
+    "turbidity": 3.4,
+    "oxygen": 7.8
+  },
+  {
+    "timestamp": "2026-05-12 2:07:01 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.1,
+    "turbidity": 3.6,
+    "oxygen": 7.5
+  },
+  {
+    "timestamp": "2026-05-13 2:07:11 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 6.6,
+    "turbidity": 3.8,
+    "oxygen": 8.2
+  },
+  {
+    "timestamp": "2026-05-12 2:07:11 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.2,
+    "turbidity": 2.4,
+    "oxygen": 7.9
+  },
+  {
+    "timestamp": "2026-05-11 2:07:11 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.4,
+    "turbidity": 3.8,
+    "oxygen": 7.9
+  },
+  {
+    "timestamp": "2026-05-12 2:07:21 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.9,
+    "turbidity": 6,
+    "oxygen": 8.4
+  },
+  {
+    "timestamp": "2026-05-11 2:07:21 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.5,
+    "turbidity": 5.2,
+    "oxygen": 7.6
+  },
+  {
+    "timestamp": "2026-05-12 2:07:21 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.2,
+    "turbidity": 2.6,
+    "oxygen": 7.2
+  },
+  {
+    "timestamp": "2026-05-13 2:07:31 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.5,
+    "turbidity": 3.2,
+    "oxygen": 8.1
+  },
+  {
+    "timestamp": "2026-05-11 2:07:31 pm",
+    "siteName": "Molonglo River",
+    "ph": 6.5,
+    "turbidity": 4.7,
+    "oxygen": 7.7
+  },
+  {
+    "timestamp": "2026-05-11 2:07:31 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7,
+    "turbidity": 4.9,
+    "oxygen": 8.2
+  },
+  {
+    "timestamp": "2026-05-12 2:07:41 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.1,
+    "turbidity": 2.3,
+    "oxygen": 8.4
+  },
+  {
+    "timestamp": "2026-05-11 2:07:41 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.4,
+    "turbidity": 4.2,
+    "oxygen": 7.1
+  },
+  {
+    "timestamp": "2026-05-11 2:07:41 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.3,
+    "turbidity": 2.4,
+    "oxygen": 8.8
+  },
+  {
+    "timestamp": "2026-05-11 2:07:51 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 6.8,
+    "turbidity": 3.8,
+    "oxygen": 8.6
+  },
+  {
+    "timestamp": "2026-05-12 2:07:51 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.2,
+    "turbidity": 2.9,
+    "oxygen": 7.6
+  },
+  {
+    "timestamp": "2026-05-11 2:07:51 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 6.6,
+    "turbidity": 5.6,
+    "oxygen": 8.5
+  },
+  {
+    "timestamp": "2026-05-13 2:08:01 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.2,
+    "turbidity": 2.3,
+    "oxygen": 7.2
+  },
+  {
+    "timestamp": "2026-05-12 2:08:01 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.3,
+    "turbidity": 1.9,
+    "oxygen": 8.5
+  },
+  {
+    "timestamp": "2026-05-13 2:08:01 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 6.6,
+    "turbidity": 4,
+    "oxygen": 7.4
+  },
+  {
+    "timestamp": "2026-05-11 2:08:11 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 6.9,
+    "turbidity": 2.7,
+    "oxygen": 7.9
+  },
+  {
+    "timestamp": "2026-05-13 2:08:11 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.9,
+    "turbidity": 4.1,
+    "oxygen": 8.8
+  },
+  {
+    "timestamp": "2026-05-12 2:08:11 pm",
     "siteName": "Gungahlin Pond",
     "ph": 7.6,
-    "turbidity": 5.6,
+    "turbidity": 5.4,
+    "oxygen": 7.5
+  },
+  {
+    "timestamp": "2026-05-12 2:08:21 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 6.8,
+    "turbidity": 5.5,
+    "oxygen": 8.4
+  },
+  {
+    "timestamp": "2026-05-11 2:08:21 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.8,
+    "turbidity": 3.7,
+    "oxygen": 8.3
+  },
+  {
+    "timestamp": "2026-05-12 2:08:21 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.2,
+    "turbidity": 2.9,
+    "oxygen": 7.2
+  },
+  {
+    "timestamp": "2026-05-11 2:08:31 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.2,
+    "turbidity": 5.5,
+    "oxygen": 7.7
+  },
+  {
+    "timestamp": "2026-05-12 2:08:31 pm",
+    "siteName": "Molonglo River",
+    "ph": 7,
+    "turbidity": 4.1,
+    "oxygen": 7.5
+  },
+  {
+    "timestamp": "2026-05-12 2:08:31 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.4,
+    "turbidity": 1.7,
+    "oxygen": 7.6
+  },
+  {
+    "timestamp": "2026-05-13 2:08:41 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 6.6,
+    "turbidity": 5.1,
+    "oxygen": 7.9
+  },
+  {
+    "timestamp": "2026-05-13 2:08:41 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.1,
+    "turbidity": 2.3,
+    "oxygen": 7.5
+  },
+  {
+    "timestamp": "2026-05-13 2:08:41 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.1,
+    "turbidity": 5.7,
+    "oxygen": 7.7
+  },
+  {
+    "timestamp": "2026-05-13 2:08:51 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.6,
+    "turbidity": 3.3,
+    "oxygen": 8.4
+  },
+  {
+    "timestamp": "2026-05-11 2:08:51 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.4,
+    "turbidity": 2.9,
+    "oxygen": 8.5
+  },
+  {
+    "timestamp": "2026-05-11 2:08:51 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.7,
+    "turbidity": 3.2,
+    "oxygen": 8.4
+  },
+  {
+    "timestamp": "2026-05-12 2:09:01 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.9,
+    "turbidity": 2.1,
+    "oxygen": 8.9
+  },
+  {
+    "timestamp": "2026-05-11 2:09:01 pm",
+    "siteName": "Molonglo River",
+    "ph": 6.9,
+    "turbidity": 2.2,
+    "oxygen": 7.8
+  },
+  {
+    "timestamp": "2026-05-13 2:09:01 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 6.9,
+    "turbidity": 2.8,
+    "oxygen": 8.4
+  },
+  {
+    "timestamp": "2026-05-13 2:09:11 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.2,
+    "turbidity": 4.3,
+    "oxygen": 7.2
+  },
+  {
+    "timestamp": "2026-05-13 2:09:11 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.2,
+    "turbidity": 4.9,
     "oxygen": 8.2
+  },
+  {
+    "timestamp": "2026-05-12 2:09:11 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.5,
+    "turbidity": 4.5,
+    "oxygen": 7.3
+  },
+  {
+    "timestamp": "2026-05-13 2:09:21 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 6.7,
+    "turbidity": 5.9,
+    "oxygen": 8.8
+  },
+  {
+    "timestamp": "2026-05-13 2:09:21 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.9,
+    "turbidity": 1.4,
+    "oxygen": 8
+  },
+  {
+    "timestamp": "2026-05-13 2:09:21 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.9,
+    "turbidity": 5,
+    "oxygen": 7.2
+  },
+  {
+    "timestamp": "2026-05-11 2:09:31 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.2,
+    "turbidity": 5.7,
+    "oxygen": 8.7
+  },
+  {
+    "timestamp": "2026-05-11 2:09:31 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.6,
+    "turbidity": 1.9,
+    "oxygen": 7.1
+  },
+  {
+    "timestamp": "2026-05-12 2:09:31 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.1,
+    "turbidity": 3.5,
+    "oxygen": 8.2
+  },
+  {
+    "timestamp": "2026-05-13 2:09:42 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7,
+    "turbidity": 1.9,
+    "oxygen": 8.9
+  },
+  {
+    "timestamp": "2026-05-12 2:09:42 pm",
+    "siteName": "Molonglo River",
+    "ph": 7,
+    "turbidity": 2.4,
+    "oxygen": 7.2
+  },
+  {
+    "timestamp": "2026-05-12 2:09:42 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 6.6,
+    "turbidity": 4.1,
+    "oxygen": 8.9
+  },
+  {
+    "timestamp": "2026-05-13 2:09:52 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 6.9,
+    "turbidity": 1.4,
+    "oxygen": 8.1
+  },
+  {
+    "timestamp": "2026-05-12 2:09:52 pm",
+    "siteName": "Molonglo River",
+    "ph": 6.6,
+    "turbidity": 4.8,
+    "oxygen": 8.4
+  },
+  {
+    "timestamp": "2026-05-12 2:09:52 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.7,
+    "turbidity": 4.7,
+    "oxygen": 7.9
+  },
+  {
+    "timestamp": "2026-05-13 2:10:02 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7,
+    "turbidity": 4.8,
+    "oxygen": 8.7
+  },
+  {
+    "timestamp": "2026-05-11 2:10:02 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.8,
+    "turbidity": 2.6,
+    "oxygen": 8.2
+  },
+  {
+    "timestamp": "2026-05-11 2:10:02 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.8,
+    "turbidity": 5.2,
+    "oxygen": 7.7
+  },
+  {
+    "timestamp": "2026-05-12 2:10:12 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7,
+    "turbidity": 4.1,
+    "oxygen": 8.8
+  },
+  {
+    "timestamp": "2026-05-12 2:10:12 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.9,
+    "turbidity": 3.7,
+    "oxygen": 7.2
+  },
+  {
+    "timestamp": "2026-05-13 2:10:12 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 6.7,
+    "turbidity": 3,
+    "oxygen": 8.1
+  },
+  {
+    "timestamp": "2026-05-13 2:10:22 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.9,
+    "turbidity": 2,
+    "oxygen": 8.7
+  },
+  {
+    "timestamp": "2026-05-13 2:10:22 pm",
+    "siteName": "Molonglo River",
+    "ph": 7,
+    "turbidity": 1.1,
+    "oxygen": 7.3
+  },
+  {
+    "timestamp": "2026-05-11 2:10:22 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 6.9,
+    "turbidity": 5.7,
+    "oxygen": 7.3
+  },
+  {
+    "timestamp": "2026-05-11 2:10:32 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 6.9,
+    "turbidity": 2.4,
+    "oxygen": 7.1
+  },
+  {
+    "timestamp": "2026-05-11 2:10:32 pm",
+    "siteName": "Molonglo River",
+    "ph": 6.6,
+    "turbidity": 1.9,
+    "oxygen": 8.8
+  },
+  {
+    "timestamp": "2026-05-13 2:10:32 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.1,
+    "turbidity": 5,
+    "oxygen": 8.9
+  },
+  {
+    "timestamp": "2026-05-11 2:10:42 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.9,
+    "turbidity": 2.6,
+    "oxygen": 8.1
+  },
+  {
+    "timestamp": "2026-05-11 2:10:42 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.5,
+    "turbidity": 5.4,
+    "oxygen": 8.5
+  },
+  {
+    "timestamp": "2026-05-13 2:10:42 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.8,
+    "turbidity": 2.5,
+    "oxygen": 8.5
+  },
+  {
+    "timestamp": "2026-05-11 2:10:52 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.3,
+    "turbidity": 5.7,
+    "oxygen": 7.9
+  },
+  {
+    "timestamp": "2026-05-13 2:10:52 pm",
+    "siteName": "Molonglo River",
+    "ph": 6.8,
+    "turbidity": 5.1,
+    "oxygen": 7.5
+  },
+  {
+    "timestamp": "2026-05-13 2:10:52 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.2,
+    "turbidity": 3.1,
+    "oxygen": 7.6
+  },
+  {
+    "timestamp": "2026-05-11 2:11:02 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 6.8,
+    "turbidity": 1.6,
+    "oxygen": 7.3
+  },
+  {
+    "timestamp": "2026-05-12 2:11:02 pm",
+    "siteName": "Molonglo River",
+    "ph": 6.6,
+    "turbidity": 5.2,
+    "oxygen": 8.6
+  },
+  {
+    "timestamp": "2026-05-11 2:11:02 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 6.8,
+    "turbidity": 4.5,
+    "oxygen": 7.9
+  },
+  {
+    "timestamp": "2026-05-12 2:11:12 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 6.9,
+    "turbidity": 3,
+    "oxygen": 8.2
+  },
+  {
+    "timestamp": "2026-05-13 2:11:12 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.8,
+    "turbidity": 1.8,
+    "oxygen": 7.3
+  },
+  {
+    "timestamp": "2026-05-11 2:11:12 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.3,
+    "turbidity": 1.9,
+    "oxygen": 7.6
+  },
+  {
+    "timestamp": "2026-05-13 2:11:22 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.8,
+    "turbidity": 3.4,
+    "oxygen": 8.4
+  },
+  {
+    "timestamp": "2026-05-13 2:11:22 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.5,
+    "turbidity": 5.3,
+    "oxygen": 8.2
+  },
+  {
+    "timestamp": "2026-05-11 2:11:22 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.3,
+    "turbidity": 2.7,
+    "oxygen": 8.9
+  },
+  {
+    "timestamp": "2026-05-11 2:11:32 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.6,
+    "turbidity": 5,
+    "oxygen": 7.7
+  },
+  {
+    "timestamp": "2026-05-12 2:11:32 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.9,
+    "turbidity": 2.3,
+    "oxygen": 8
+  },
+  {
+    "timestamp": "2026-05-13 2:11:32 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.5,
+    "turbidity": 5.7,
+    "oxygen": 7.7
+  },
+  {
+    "timestamp": "2026-05-11 2:11:42 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 6.9,
+    "turbidity": 1.2,
+    "oxygen": 7.7
+  },
+  {
+    "timestamp": "2026-05-12 2:11:42 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.4,
+    "turbidity": 1.2,
+    "oxygen": 7.4
+  },
+  {
+    "timestamp": "2026-05-13 2:11:42 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 6.7,
+    "turbidity": 4.5,
+    "oxygen": 8.3
+  },
+  {
+    "timestamp": "2026-05-13 2:11:52 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 6.5,
+    "turbidity": 5.4,
+    "oxygen": 8.3
+  },
+  {
+    "timestamp": "2026-05-13 2:11:52 pm",
+    "siteName": "Molonglo River",
+    "ph": 6.8,
+    "turbidity": 4.9,
+    "oxygen": 7.5
+  },
+  {
+    "timestamp": "2026-05-11 2:11:52 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.9,
+    "turbidity": 6,
+    "oxygen": 7.4
+  },
+  {
+    "timestamp": "2026-05-12 2:12:02 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.8,
+    "turbidity": 1.1,
+    "oxygen": 7.4
+  },
+  {
+    "timestamp": "2026-05-13 2:12:02 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.1,
+    "turbidity": 3.7,
+    "oxygen": 8.5
+  },
+  {
+    "timestamp": "2026-05-12 2:12:02 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.5,
+    "turbidity": 4.4,
+    "oxygen": 9
+  },
+  {
+    "timestamp": "2026-05-13 2:12:12 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.5,
+    "turbidity": 5.9,
+    "oxygen": 7.2
+  },
+  {
+    "timestamp": "2026-05-12 2:12:12 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.1,
+    "turbidity": 3.1,
+    "oxygen": 7.1
+  },
+  {
+    "timestamp": "2026-05-12 2:12:12 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.9,
+    "turbidity": 3.8,
+    "oxygen": 7.1
+  },
+  {
+    "timestamp": "2026-05-11 2:12:22 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.7,
+    "turbidity": 5.6,
+    "oxygen": 7.5
+  },
+  {
+    "timestamp": "2026-05-11 2:12:22 pm",
+    "siteName": "Molonglo River",
+    "ph": 6.8,
+    "turbidity": 2.5,
+    "oxygen": 7.4
+  },
+  {
+    "timestamp": "2026-05-13 2:12:22 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.1,
+    "turbidity": 2.4,
+    "oxygen": 7.3
+  },
+  {
+    "timestamp": "2026-05-12 2:12:32 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.8,
+    "turbidity": 5.9,
+    "oxygen": 7.7
+  },
+  {
+    "timestamp": "2026-05-12 2:12:32 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.9,
+    "turbidity": 5.9,
+    "oxygen": 8.6
+  },
+  {
+    "timestamp": "2026-05-11 2:12:32 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 6.6,
+    "turbidity": 2.1,
+    "oxygen": 7.3
+  },
+  {
+    "timestamp": "2026-05-13 2:12:42 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.2,
+    "turbidity": 4.6,
+    "oxygen": 7.2
+  },
+  {
+    "timestamp": "2026-05-11 2:12:42 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.9,
+    "turbidity": 4,
+    "oxygen": 7.4
+  },
+  {
+    "timestamp": "2026-05-13 2:12:42 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.9,
+    "turbidity": 1.7,
+    "oxygen": 7.2
+  },
+  {
+    "timestamp": "2026-05-11 2:12:52 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7,
+    "turbidity": 4.4,
+    "oxygen": 8.5
+  },
+  {
+    "timestamp": "2026-05-12 2:12:52 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.7,
+    "turbidity": 1.6,
+    "oxygen": 7.1
+  },
+  {
+    "timestamp": "2026-05-13 2:12:52 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 6.5,
+    "turbidity": 5.9,
+    "oxygen": 7.2
+  },
+  {
+    "timestamp": "2026-05-12 2:13:02 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.4,
+    "turbidity": 4.4,
+    "oxygen": 7.7
+  },
+  {
+    "timestamp": "2026-05-12 2:13:02 pm",
+    "siteName": "Molonglo River",
+    "ph": 6.9,
+    "turbidity": 3.1,
+    "oxygen": 8.3
+  },
+  {
+    "timestamp": "2026-05-12 2:13:02 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.4,
+    "turbidity": 3.9,
+    "oxygen": 7.6
+  },
+  {
+    "timestamp": "2026-05-12 2:13:12 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.2,
+    "turbidity": 1.6,
+    "oxygen": 7
+  },
+  {
+    "timestamp": "2026-05-12 2:13:12 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.7,
+    "turbidity": 3.2,
+    "oxygen": 7.6
+  },
+  {
+    "timestamp": "2026-05-12 2:13:12 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.4,
+    "turbidity": 1.6,
+    "oxygen": 8.4
+  },
+  {
+    "timestamp": "2026-05-11 2:13:22 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 6.6,
+    "turbidity": 5.9,
+    "oxygen": 8
+  },
+  {
+    "timestamp": "2026-05-12 2:13:22 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.7,
+    "turbidity": 1.8,
+    "oxygen": 8.5
+  },
+  {
+    "timestamp": "2026-05-13 2:13:22 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.7,
+    "turbidity": 2.8,
+    "oxygen": 7.8
+  },
+  {
+    "timestamp": "2026-05-13 2:13:32 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.7,
+    "turbidity": 2.4,
+    "oxygen": 8.6
+  },
+  {
+    "timestamp": "2026-05-12 2:13:32 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.9,
+    "turbidity": 5.4,
+    "oxygen": 8.1
+  },
+  {
+    "timestamp": "2026-05-12 2:13:32 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.4,
+    "turbidity": 2.7,
+    "oxygen": 8.6
+  },
+  {
+    "timestamp": "2026-05-12 2:13:42 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.2,
+    "turbidity": 2.8,
+    "oxygen": 8
+  },
+  {
+    "timestamp": "2026-05-12 2:13:42 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.6,
+    "turbidity": 5.4,
+    "oxygen": 7.5
+  },
+  {
+    "timestamp": "2026-05-12 2:13:42 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 6.7,
+    "turbidity": 5.3,
+    "oxygen": 7.5
+  },
+  {
+    "timestamp": "2026-05-12 2:13:52 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 6.9,
+    "turbidity": 4.2,
+    "oxygen": 7.1
+  },
+  {
+    "timestamp": "2026-05-11 2:13:52 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.9,
+    "turbidity": 1.1,
+    "oxygen": 7.3
+  },
+  {
+    "timestamp": "2026-05-13 2:13:52 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.1,
+    "turbidity": 5.8,
+    "oxygen": 8.3
+  },
+  {
+    "timestamp": "2026-05-13 2:14:02 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.5,
+    "turbidity": 5.3,
+    "oxygen": 8.3
+  },
+  {
+    "timestamp": "2026-05-11 2:14:02 pm",
+    "siteName": "Molonglo River",
+    "ph": 6.7,
+    "turbidity": 1.9,
+    "oxygen": 7.5
+  },
+  {
+    "timestamp": "2026-05-12 2:14:02 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.6,
+    "turbidity": 3,
+    "oxygen": 7.6
+  },
+  {
+    "timestamp": "2026-05-11 2:14:12 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.1,
+    "turbidity": 2.4,
+    "oxygen": 7.4
+  },
+  {
+    "timestamp": "2026-05-12 2:14:12 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.2,
+    "turbidity": 3.1,
+    "oxygen": 7.7
+  },
+  {
+    "timestamp": "2026-05-13 2:14:12 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 8,
+    "turbidity": 3.4,
+    "oxygen": 8.2
+  },
+  {
+    "timestamp": "2026-05-11 2:14:22 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.6,
+    "turbidity": 1.5,
+    "oxygen": 7.1
+  },
+  {
+    "timestamp": "2026-05-11 2:14:22 pm",
+    "siteName": "Molonglo River",
+    "ph": 6.8,
+    "turbidity": 2.7,
+    "oxygen": 8.8
+  },
+  {
+    "timestamp": "2026-05-11 2:14:22 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 6.9,
+    "turbidity": 1.5,
+    "oxygen": 8.4
+  },
+  {
+    "timestamp": "2026-05-12 2:14:32 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.4,
+    "turbidity": 3,
+    "oxygen": 8.7
+  },
+  {
+    "timestamp": "2026-05-13 2:14:32 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.1,
+    "turbidity": 4.8,
+    "oxygen": 8
+  },
+  {
+    "timestamp": "2026-05-11 2:14:32 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.9,
+    "turbidity": 5.9,
+    "oxygen": 8.6
+  },
+  {
+    "timestamp": "2026-05-12 2:14:42 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.8,
+    "turbidity": 5.8,
+    "oxygen": 8.9
+  },
+  {
+    "timestamp": "2026-05-13 2:14:42 pm",
+    "siteName": "Molonglo River",
+    "ph": 6.7,
+    "turbidity": 5.6,
+    "oxygen": 7.4
+  },
+  {
+    "timestamp": "2026-05-11 2:14:42 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.8,
+    "turbidity": 1.4,
+    "oxygen": 7.3
+  },
+  {
+    "timestamp": "2026-05-11 2:14:52 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 6.9,
+    "turbidity": 2,
+    "oxygen": 7.1
+  },
+  {
+    "timestamp": "2026-05-11 2:14:52 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.3,
+    "turbidity": 1.7,
+    "oxygen": 8.8
+  },
+  {
+    "timestamp": "2026-05-12 2:14:52 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.2,
+    "turbidity": 2.7,
+    "oxygen": 7.9
+  },
+  {
+    "timestamp": "2026-05-11 2:15:02 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7,
+    "turbidity": 2,
+    "oxygen": 8
+  },
+  {
+    "timestamp": "2026-05-13 2:15:02 pm",
+    "siteName": "Molonglo River",
+    "ph": 6.8,
+    "turbidity": 4.8,
+    "oxygen": 8
+  },
+  {
+    "timestamp": "2026-05-13 2:15:02 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 6.7,
+    "turbidity": 1.8,
+    "oxygen": 7.8
+  },
+  {
+    "timestamp": "2026-05-13 2:15:12 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 6.8,
+    "turbidity": 5.8,
+    "oxygen": 8.5
+  },
+  {
+    "timestamp": "2026-05-13 2:15:12 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.2,
+    "turbidity": 2.7,
+    "oxygen": 8.2
+  },
+  {
+    "timestamp": "2026-05-11 2:15:12 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.6,
+    "turbidity": 2.2,
+    "oxygen": 7.3
+  },
+  {
+    "timestamp": "2026-05-13 2:15:22 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 6.7,
+    "turbidity": 4.4,
+    "oxygen": 8.9
+  },
+  {
+    "timestamp": "2026-05-11 2:15:22 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.1,
+    "turbidity": 2.3,
+    "oxygen": 7.6
+  },
+  {
+    "timestamp": "2026-05-13 2:15:22 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.5,
+    "turbidity": 2.3,
+    "oxygen": 7.6
+  },
+  {
+    "timestamp": "2026-05-11 2:15:32 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7,
+    "turbidity": 5.6,
+    "oxygen": 8.5
+  },
+  {
+    "timestamp": "2026-05-11 2:15:32 pm",
+    "siteName": "Molonglo River",
+    "ph": 8,
+    "turbidity": 3.9,
+    "oxygen": 7.9
+  },
+  {
+    "timestamp": "2026-05-12 2:15:32 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.1,
+    "turbidity": 1.8,
+    "oxygen": 8.6
+  },
+  {
+    "timestamp": "2026-05-11 2:15:42 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.8,
+    "turbidity": 3.5,
+    "oxygen": 8.1
+  },
+  {
+    "timestamp": "2026-05-13 2:15:42 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.2,
+    "turbidity": 1.8,
+    "oxygen": 7.5
+  },
+  {
+    "timestamp": "2026-05-11 2:15:42 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 6.9,
+    "turbidity": 4.3,
+    "oxygen": 8.4
+  },
+  {
+    "timestamp": "2026-05-11 2:15:52 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.4,
+    "turbidity": 1.7,
+    "oxygen": 7
+  },
+  {
+    "timestamp": "2026-05-11 2:15:52 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.9,
+    "turbidity": 1.8,
+    "oxygen": 7.9
+  },
+  {
+    "timestamp": "2026-05-12 2:15:52 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 8,
+    "turbidity": 4.8,
+    "oxygen": 7.2
+  },
+  {
+    "timestamp": "2026-05-11 2:16:02 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.7,
+    "turbidity": 4.8,
+    "oxygen": 7.5
+  },
+  {
+    "timestamp": "2026-05-13 2:16:02 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.3,
+    "turbidity": 2.7,
+    "oxygen": 8
+  },
+  {
+    "timestamp": "2026-05-13 2:16:02 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.7,
+    "turbidity": 3.5,
+    "oxygen": 7.6
+  },
+  {
+    "timestamp": "2026-05-12 2:16:12 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.6,
+    "turbidity": 2.1,
+    "oxygen": 8.2
+  },
+  {
+    "timestamp": "2026-05-11 2:16:12 pm",
+    "siteName": "Molonglo River",
+    "ph": 6.9,
+    "turbidity": 4.6,
+    "oxygen": 8.3
+  },
+  {
+    "timestamp": "2026-05-12 2:16:12 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.7,
+    "turbidity": 2.9,
+    "oxygen": 8.8
+  },
+  {
+    "timestamp": "2026-05-12 2:16:22 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.5,
+    "turbidity": 2.4,
+    "oxygen": 8
+  },
+  {
+    "timestamp": "2026-05-13 2:16:22 pm",
+    "siteName": "Molonglo River",
+    "ph": 7.1,
+    "turbidity": 3.7,
+    "oxygen": 7.7
+  },
+  {
+    "timestamp": "2026-05-12 2:16:22 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 6.8,
+    "turbidity": 5.1,
+    "oxygen": 8.8
+  },
+  {
+    "timestamp": "2026-05-13 2:16:32 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.7,
+    "turbidity": 4,
+    "oxygen": 7.9
+  },
+  {
+    "timestamp": "2026-05-12 2:16:32 pm",
+    "siteName": "Molonglo River",
+    "ph": 6.9,
+    "turbidity": 3.3,
+    "oxygen": 8.5
+  },
+  {
+    "timestamp": "2026-05-12 2:16:32 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.7,
+    "turbidity": 5.2,
+    "oxygen": 7.7
+  },
+  {
+    "timestamp": "2026-05-12 2:16:42 pm",
+    "siteName": "Yarralumla Creek",
+    "ph": 7.8,
+    "turbidity": 5,
+    "oxygen": 7.9
+  },
+  {
+    "timestamp": "2026-05-12 2:16:42 pm",
+    "siteName": "Molonglo River",
+    "ph": 6.9,
+    "turbidity": 2.2,
+    "oxygen": 7.8
+  },
+  {
+    "timestamp": "2026-05-12 2:16:42 pm",
+    "siteName": "Gungahlin Pond",
+    "ph": 7.4,
+    "turbidity": 4.5,
+    "oxygen": 8
+  },
+  {
+    "timestamp": "2026-05-16 12:18:52 am",
+    "siteName": "Yarralumla Creek",
+    "ph": 5.8,
+    "turbidity": 19.3,
+    "oxygen": 2.2
+  },
+  {
+    "timestamp": "2026-05-16 12:18:52 am",
+    "siteName": "Molonglo River",
+    "ph": 5.9,
+    "turbidity": 12.7,
+    "oxygen": 3.9
+  },
+  {
+    "timestamp": "2026-05-16 12:18:52 am",
+    "siteName": "Gungahlin Pond",
+    "ph": 5.4,
+    "turbidity": 16.3,
+    "oxygen": 2.1
+  },
+  {
+    "timestamp": "2026-05-16 12:19:02 am",
+    "siteName": "Yarralumla Creek",
+    "ph": 5.5,
+    "turbidity": 10.1,
+    "oxygen": 2.3
+  },
+  {
+    "timestamp": "2026-05-16 12:19:02 am",
+    "siteName": "Molonglo River",
+    "ph": 5.5,
+    "turbidity": 14.7,
+    "oxygen": 3.6
+  },
+  {
+    "timestamp": "2026-05-16 12:19:02 am",
+    "siteName": "Gungahlin Pond",
+    "ph": 5.8,
+    "turbidity": 16.8,
+    "oxygen": 2.6
+  },
+  {
+    "timestamp": "2026-05-16 12:19:12 am",
+    "siteName": "Yarralumla Creek",
+    "ph": 5.4,
+    "turbidity": 19.2,
+    "oxygen": 3.5
+  },
+  {
+    "timestamp": "2026-05-16 12:19:12 am",
+    "siteName": "Molonglo River",
+    "ph": 5.9,
+    "turbidity": 19.7,
+    "oxygen": 2.4
+  },
+  {
+    "timestamp": "2026-05-16 12:19:12 am",
+    "siteName": "Gungahlin Pond",
+    "ph": 5.7,
+    "turbidity": 10.5,
+    "oxygen": 2.9
+  },
+  {
+    "timestamp": "2026-05-16 12:19:22 am",
+    "siteName": "Yarralumla Creek",
+    "ph": 5.7,
+    "turbidity": 17.3,
+    "oxygen": 2.7
+  },
+  {
+    "timestamp": "2026-05-16 12:19:22 am",
+    "siteName": "Molonglo River",
+    "ph": 5.9,
+    "turbidity": 19.1,
+    "oxygen": 2.2
+  },
+  {
+    "timestamp": "2026-05-16 12:19:22 am",
+    "siteName": "Gungahlin Pond",
+    "ph": 6,
+    "turbidity": 11.5,
+    "oxygen": 2.5
+  },
+  {
+    "timestamp": "2026-05-16 12:19:32 am",
+    "siteName": "Yarralumla Creek",
+    "ph": 5.9,
+    "turbidity": 14.3,
+    "oxygen": 2.6
+  },
+  {
+    "timestamp": "2026-05-16 12:19:32 am",
+    "siteName": "Molonglo River",
+    "ph": 5.4,
+    "turbidity": 15.7,
+    "oxygen": 2.4
+  },
+  {
+    "timestamp": "2026-05-16 12:19:32 am",
+    "siteName": "Gungahlin Pond",
+    "ph": 5.2,
+    "turbidity": 15.4,
+    "oxygen": 2.7
+  },
+  {
+    "timestamp": "2026-05-16 12:19:42 am",
+    "siteName": "Yarralumla Creek",
+    "ph": 5.2,
+    "turbidity": 19.1,
+    "oxygen": 2.5
+  },
+  {
+    "timestamp": "2026-05-16 12:19:42 am",
+    "siteName": "Molonglo River",
+    "ph": 6,
+    "turbidity": 19.9,
+    "oxygen": 2.1
+  },
+  {
+    "timestamp": "2026-05-16 12:19:42 am",
+    "siteName": "Gungahlin Pond",
+    "ph": 5.7,
+    "turbidity": 15.5,
+    "oxygen": 3.9
+  },
+  {
+    "timestamp": "2026-05-16 12:19:52 am",
+    "siteName": "Yarralumla Creek",
+    "ph": 5.3,
+    "turbidity": 17.7,
+    "oxygen": 2.7
+  },
+  {
+    "timestamp": "2026-05-16 12:19:52 am",
+    "siteName": "Molonglo River",
+    "ph": 5.2,
+    "turbidity": 10.5,
+    "oxygen": 3.1
+  },
+  {
+    "timestamp": "2026-05-16 12:19:52 am",
+    "siteName": "Gungahlin Pond",
+    "ph": 5.2,
+    "turbidity": 15.8,
+    "oxygen": 3.5
+  },
+  {
+    "timestamp": "2026-05-16 12:20:02 am",
+    "siteName": "Yarralumla Creek",
+    "ph": 5.1,
+    "turbidity": 14.7,
+    "oxygen": 2.9
+  },
+  {
+    "timestamp": "2026-05-16 12:20:02 am",
+    "siteName": "Molonglo River",
+    "ph": 5.7,
+    "turbidity": 10.6,
+    "oxygen": 2.9
+  },
+  {
+    "timestamp": "2026-05-16 12:20:02 am",
+    "siteName": "Gungahlin Pond",
+    "ph": 5.7,
+    "turbidity": 14.3,
+    "oxygen": 3.1
+  },
+  {
+    "timestamp": "2026-05-16 12:20:12 am",
+    "siteName": "Yarralumla Creek",
+    "ph": 5.8,
+    "turbidity": 19.1,
+    "oxygen": 3.1
+  },
+  {
+    "timestamp": "2026-05-16 12:20:12 am",
+    "siteName": "Molonglo River",
+    "ph": 5.3,
+    "turbidity": 19,
+    "oxygen": 2.6
+  },
+  {
+    "timestamp": "2026-05-16 12:20:12 am",
+    "siteName": "Gungahlin Pond",
+    "ph": 5.8,
+    "turbidity": 15.9,
+    "oxygen": 3.6
   }
 ]

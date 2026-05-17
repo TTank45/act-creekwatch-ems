@@ -1,5 +1,30 @@
 [
   {
+    "id": 1778636061299,
+    "message": "Simulator enabled",
+    "time": "11:34:21 am"
+  },
+  {
+    "id": 1778452984194,
+    "message": "Critical pollution event triggered",
+    "time": "8:43:04 am"
+  },
+  {
+    "id": 1778452697036,
+    "message": "Critical pollution event triggered",
+    "time": "8:38:17 am"
+  },
+  {
+    "id": 1778452650420,
+    "message": "System restored to normal",
+    "time": "8:37:30 am"
+  },
+  {
+    "id": 1778049860849,
+    "message": "Critical pollution event triggered",
+    "time": "4:44:20 pm"
+  },
+  {
     "id": 1777969546808,
     "message": "System restored to normal",
     "time": "6:25:46 pm"

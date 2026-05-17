@@ -1,11 +1,6 @@
 const fs = require("fs");
 const path = require("path");
 
-const systemLogsFilePath = path.join(
-  __dirname,
-  "../data/systemLogs.json"
-);
-
 const latestReadingsFilePath = path.join(
   __dirname,
   "../data/latestReadings.json"
@@ -105,11 +100,12 @@ function buildHistoricalTrends(rows) {
 function buildTelemetryTrends() {
   const history = readJsonFile(telemetryHistoryFilePath, []);
 
-  return history.slice(-30).map((entry) => ({
-    date: entry.timestamp,
-    ph: entry.ph,
-    turbidity: entry.turbidity,
-    oxygen: entry.oxygen,
+  return history.slice(-150).map((entry) => ({
+    timestamp: entry.timestamp,
+    date: String(entry.timestamp).split(" ")[0],
+    ph: Number(entry.ph),
+    turbidity: Number(entry.turbidity),
+    oxygen: Number(entry.oxygen),
     siteName: entry.siteName,
   }));
 }
@@ -164,8 +160,6 @@ const getPublicDashboard = (req, res) => {
   historicalTrends: buildTelemetryTrends(),
   recentAlerts: alerts.slice(0, 5),
   latestReadings: rows,
-
-  systemLogs: readJsonFile(systemLogsFilePath, []),
 });
 };
 

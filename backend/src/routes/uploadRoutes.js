@@ -25,10 +25,41 @@ const storage = multer.diskStorage({
     cb(null, uniqueName);
   },
 });
+const fileFilter = (req, file, cb) => {
+  const allowedTypes = [".csv"];
 
-const upload = multer({ storage });
+  const ext = path.extname(
+    file.originalname
+  ).toLowerCase();
 
+  if (!allowedTypes.includes(ext)) {
+    return cb(
+      new Error(
+        "Only CSV files are allowed."
+      )
+    );
+  }
+
+  cb(null, true);
+};
+
+const upload = multer({
+  storage,
+  fileFilter,
+  limits: {
+    fileSize: 5 * 1024 * 1024, // 5MB
+  },
+});
 router.get("/", getUploads);
-router.post("/", upload.single("csvFile"), uploadCsvFile);
+router.post("/", (req, res, next) => {
+  upload.single("csvFile")(req, res, (error) => {
+    if (error) {
+      return res.status(400).json({
+        message: error.message,
+      });
+    }
 
+    next();
+  });
+}, uploadCsvFile);
 module.exports = router;
